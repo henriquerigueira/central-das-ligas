@@ -725,6 +725,8 @@ a.tcp:hover{border-color:var(--acc)}
 .cmpn{display:block;margin-top:4px;color:#ffd640;font-size:11.5px;line-height:1.35}
 .gpreg{align-items:center;margin-bottom:8px}.gpreg .k{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-right:4px}
 .vrow .sim b{display:block;font:800 18px var(--disp);color:#fff;line-height:1}.vrow .sim small{display:block;font-size:10px;color:var(--mut);white-space:nowrap}.vrow .sim{text-align:right}
+.tpbar{margin-bottom:14px;gap:16px;flex-wrap:wrap}
+.h2hr.clk,.l5 .r.clk{cursor:pointer;border-radius:8px;transition:background .15s}.h2hr.clk:hover,.l5 .r.clk:hover{background:rgba(255,255,255,.05)}
 .gprow.clk{cursor:pointer}.gprow.clk:hover{background:rgba(255,255,255,.04)}.gprow.clk:hover .who b{color:var(--acc)}
 .scfill{display:flex;align-items:center;gap:16px;margin:0 0 14px;padding:12px 16px;border-radius:14px;background:rgba(255,214,64,.07);border:1px solid rgba(255,214,64,.28);font-size:13px;color:#dfe6f3}
 .scfill small{display:block;margin-top:4px;color:var(--mut)}.scfill>div{flex:1}.scfill .chip{flex:none}
@@ -890,6 +892,11 @@ body.tv .wrap{max-width:none;padding:18px 26px}
 .pfbars b{font:800 20px var(--disp)}
 .pfbars i{display:flex;align-items:flex-end;width:100%;max-width:46px;height:110px;border-radius:8px;background:rgba(255,255,255,.05);overflow:hidden}
 .pfbars em{display:block;width:100%;border-radius:8px 8px 0 0}
+.pftc{margin-bottom:12px}.pftc .chip img,.pftt td.tm img{width:16px;height:16px;object-fit:contain;display:inline-block;vertical-align:-3px;margin-right:6px}
+.pfts{padding:0;margin-bottom:12px}.pfts small{display:block;color:var(--mut);font-size:11px;margin-top:2px}
+.pftt tbody tr{cursor:pointer}
+.pfcm{margin:18px 0 -4px;align-items:center}.pfcm .r{color:var(--mut);font-size:12.5px}
+[data-pfas] small{opacity:.6;font-size:10.5px;margin-left:3px}
 .pfwarn{margin-top:10px;padding:8px 12px;border-radius:10px;background:rgba(255,146,58,.1);border:1px solid rgba(255,146,58,.35);color:#ffc89a;font-size:12.5px}
 .pfbars i.fm{outline:1px dashed rgba(255,255,255,.3);outline-offset:2px}
 .pfbars span{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--mut)}
@@ -911,6 +918,74 @@ body.tv .wrap{max-width:none;padding:18px 26px}
 .pfrad .rl{fill:#c5d0e6;font:700 10.5px Inter;letter-spacing:.5px}
 .pfrad .rl.na{fill:#5b6680}
 .pfrad .rv{fill:rgba(255,255,255,.3);font:600 9px Inter}
+.pfrad .rp{font:800 13px var(--disp)}
+.pfradw{width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pfradw .pfrad{max-width:520px}
+.radlg{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;font-size:11.5px;color:var(--mut2)}
+.radlg span{display:flex;align-items:center;gap:6px}.radlg i{width:10px;height:10px;border-radius:3px;opacity:.8}
+.tsc{padding:16px 18px}
+.tsbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.tssel{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:6px 10px;font-size:12.5px;color:var(--mut)}
+.tssel select{background:transparent;border:0;color:var(--txt,#fff);font:600 13px Inter;outline:0;max-width:240px}.tssel option{background:#151a26}
+.tsbar .chip{margin-left:auto}
+.tshead{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.tshead h3{margin:0 0 4px;font:700 17px var(--head,Inter)}.tshead h3 span{color:var(--mut);font-weight:500}
+.tshead p{margin:0;color:var(--mut);font-size:12.5px;max-width:420px;line-height:1.45}
+.tskpi{display:flex;gap:22px;flex-wrap:wrap}.tskpi div{display:flex;flex-direction:column;min-width:90px}
+.tskpi small{font-size:11px;color:var(--mut)}.tskpi b{font:800 24px var(--disp);line-height:1.15}.tskpi em{font-style:normal;font-size:11px;color:var(--mut)}
+.tskpi em.up{color:#3ecf8e}.tskpi em.dn{color:#f0644f}
+.tslg{display:flex;gap:16px;flex-wrap:wrap;font-size:11.5px;color:var(--mut2);margin:14px 0 6px}
+.tslg span{display:flex;align-items:center;gap:6px}.tslg i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.tslg i.W{background:#3ecf8e}.tslg i.D{background:#8a93a6}.tslg i.L{background:#f0644f}.tslg i.ln{height:2px;width:16px;background:#fff}.tslg i.da{height:0;width:16px;border-top:2px dashed rgba(255,255,255,.55);border-radius:0}
+.tschart{position:relative;margin-top:4px}.tschart svg{width:100%;display:block;overflow:visible}
+.tsmk{font:700 11px Inter}.tsbl{fill:#fff;font:800 11px var(--disp)}
+.tschart text{paint-order:stroke;stroke:#141925;stroke-width:3px;stroke-linejoin:round}
+.tsbadge{font-style:normal;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px}.tsbadge.W{background:rgba(62,207,142,.18);color:#3ecf8e}.tsbadge.D{background:rgba(138,147,166,.2);color:#c5cbd8}.tsbadge.L{background:rgba(240,100,79,.18);color:#f0644f}
+.tstog{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:10px;color:var(--mut2);font:600 12.5px Inter;padding:7px 12px;cursor:pointer}
+.tstog i{width:26px;height:15px;border-radius:9px;background:rgba(255,255,255,.15);position:relative;transition:.2s}.tstog i:after{content:'';position:absolute;top:2px;left:2px;width:11px;height:11px;border-radius:50%;background:#fff;transition:.2s}
+.tstog.on{color:#fff}.tstog.on i{background:#3ecf8e}.tstog.on i:after{left:13px}
+.tswarn{background:rgba(255,190,60,.08);border:1px solid rgba(255,190,60,.3);color:#ffd88a;border-radius:10px;padding:8px 12px;font-size:12.5px;margin-bottom:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tskpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 4px}
+.tskpi>div{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:10px 12px;min-width:0}
+.tskpi em{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tskpi b.up{color:#3ecf8e}.tskpi b.dn{color:#f0644f}
+@media (max-width:700px){.tskpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tsseq{margin-top:10px}.tsseq small{display:block;font-size:11px;color:var(--mut);margin-bottom:5px}
+.tsseq div{display:flex;gap:2px}.tsseq i{flex:1;height:12px;border-radius:2px;cursor:pointer;min-width:2px}.tsseq i:hover{filter:brightness(1.4)}
+.tsseq i.W,.tsmm i.W{background:#3ecf8e}.tsseq i.D,.tsmm i.D{background:#8a93a6}.tsseq i.L,.tsmm i.L{background:#f0644f}
+.tsinfo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
+.tsinfo .card-b{padding:14px 16px}
+@media (max-width:900px){.tsinfo{grid-template-columns:minmax(0,1fr)}}
+.tswdl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.tswdl div{border-radius:10px;padding:8px 10px;background:rgba(255,255,255,.03)}
+.tswdl b{display:block;font:800 26px var(--disp);line-height:1}.tswdl small{font-size:11px;color:var(--mut)}
+.tswdl .W b{color:#3ecf8e}.tswdl .D b{color:#aab3c5}.tswdl .L b{color:#f0644f}
+.tsbarw{display:flex;height:8px;border-radius:5px;overflow:hidden;gap:2px;margin-bottom:12px}.tsbarw.sm{height:6px;margin:8px 0}
+.tsbarw i.W{background:#3ecf8e}.tsbarw i.D{background:#8a93a6}.tsbarw i.L{background:#f0644f}
+.tsln{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid rgba(255,255,255,.05);font-size:12.5px}
+.tsln span{color:var(--mut2)}.tsln small{color:var(--mut);font-size:10.5px}.tsln b{font-weight:700;text-align:right}.tsln em{font-style:normal}
+.tsln .up,.tsln b.up{color:#3ecf8e}.tsln .dn,.tsln b.dn{color:#f0644f}
+.tsha{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tshac{background:rgba(255,255,255,.03);border-radius:12px;padding:10px 12px}
+.tshat{font:700 14px var(--head,Inter);display:flex;justify-content:space-between;align-items:baseline}.tshat small{font:500 11px Inter;color:var(--mut)}
+.tscp{padding:8px 6px;border-radius:10px;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 150px;grid-template-rows:auto auto;column-gap:10px}
+.tscp:hover{background:rgba(255,255,255,.04)}.tscp.on{background:rgba(62,207,142,.08);outline:1px solid rgba(62,207,142,.3)}
+.tscpn{display:flex;align-items:center;gap:7px;font-weight:700;font-size:13px;min-width:0}.tscpn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tscpn img{width:16px;height:16px;object-fit:contain}
+.tscp small{grid-column:1;color:var(--mut);font-size:11px}
+.tscpv{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:8px}.tscpv b{font:800 15px var(--disp);min-width:48px;text-align:right}
+.tsna{color:var(--mut);font-size:11px;margin-left:auto}
+.mk{font-style:normal;font-size:10px;font-weight:700;padding:1px 6px;border-radius:6px}.mk.champ{background:rgba(255,209,102,.15);color:#ffd166}.mk.vice{background:rgba(159,180,255,.15);color:#9fb4ff}.mk.out{background:rgba(196,155,255,.12);color:#c49bff}
+.tsbr{flex:1;height:7px;background:rgba(255,255,255,.06);border-radius:4px;overflow:hidden;display:block}.tsbr i{display:block;height:100%;border-radius:4px}
+.tsmm>div{display:grid;grid-template-columns:34px minmax(0,1fr) 54px 92px;align-items:center;gap:10px;padding:4px 0;font-size:12px}
+.tsmm span{color:var(--mut2);font-weight:600}.tsmm b{font:800 14px var(--disp);text-align:right}.tsmm small{display:flex;gap:2px;flex-wrap:wrap}.tsmm i{width:7px;height:7px;border-radius:2px}
+.tsins{grid-column:1/-1}.tsins ul{margin:0;padding-left:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}.tsins li{margin:5px 0;font-size:13px;color:var(--mut2);line-height:1.45}.tsins li b{color:#fff}
+@media (max-width:900px){.tsins ul{grid-template-columns:1fr}}
+.tstt{display:flex;gap:10px;align-items:center;margin-bottom:6px}.tstt img{width:28px;height:28px;object-fit:contain}.tstt small{margin:2px 0 0!important}
+.tssc{font:800 18px var(--disp)}.tstip .tsr.dim span,.tstip .tsr.dim b{color:var(--mut2);font-weight:600}.tstip .tsr.mk span{color:#ffd166;font-weight:700;font-size:11.5px}
+.tsax{fill:#7c879e;font:600 10.5px Inter}
+.tsb.hv{fill-opacity:1!important;stroke:#fff;stroke-width:1}
+.tstip{position:absolute;z-index:5;background:#1b2130;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 12px;min-width:210px;pointer-events:none;box-shadow:0 10px 30px rgba(0,0,0,.45);font-size:12px}
+.tstip[hidden]{display:none}
+.tstip b{display:block;font-size:13px}.tstip small{display:block;color:var(--mut);margin:2px 0 8px}
+.tstip .tsr{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px}.tstip .tsr span{font-weight:700}.tstip .tsr em{font-style:normal;padding:1px 8px;border-radius:6px}
+.radtx{font-size:11.5px;color:var(--mut);text-align:center;line-height:1.45;max-width:440px}
 .lgn{display:block;font-size:11px;color:var(--mut)}
 .pfcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
 .pfc{margin:0;padding:14px 16px}
@@ -1334,7 +1409,7 @@ const GROUPS = [
 const FOTMOB = {'eng.1':47,'esp.1':87,'ita.1':55,'ger.1':54,'fra.1':53,'ned.1':57,'por.1':61,'bra.1':268,'bra.2':8814,'arg.1':112,'usa.1':130,'mex.1':230,'ksa.1':536,
   'uefa.champions':42,'uefa.europa':73,'uefa.europa.conf':10216,'conmebol.libertadores':45,'conmebol.sudamericana':299,'eng.2':48,'tur.1':71,'sco.1':64,'bel.1':40,'gre.1':135,
   'col.1':274,'chi.1':273,'uru.1':161,'jpn.1':223,'bra.copa_do_brazil':9067,'esp.2':140,'ger.2':146,
-  'eng.fa':132,'eng.league_cup':133,'esp.copa_del_rey':138,'ita.coppa_italia':141,'ger.dfb_pokal':209,'por.taca.portugal':186,'fifa.cwc':78,'arg.copa':9305};
+  'eng.fa':132,'eng.league_cup':133,'esp.copa_del_rey':138,'ita.coppa_italia':141,'ger.dfb_pokal':209,'por.taca.portugal':186,'fifa.cwc':78,'arg.copa':9305,'per.1':131,'ecu.1':246,'bol.1':144,'par.1':199,'bra.copa_do_nordeste':9429};
 const LEAGUES = {}; const ORDER = [];
 GROUPS.forEach(g => g.items.forEach(([code,name,tag]) => { LEAGUES[code] = {code,name,tag,group:g.name}; ORDER.push(code); }));
 const isCup = c => /^(uefa|conmebol|fifa|concacaf)\.|copa|cup|pokal|coppa|coupe|\.fa$|charity|taca|tennents|sco\.cis|supercopa/.test(c);
@@ -2245,7 +2320,39 @@ async function tabArtilharia(ld, seq) {
     });
     return h + '</div>';
   };
-  $('#tabc').innerHTML = `<div class="lgrid">${col('Artilheiros', find('goalsLeaders'), 'gols')}${col('Garçons', find('assistsLeaders'), 'assistências')}</div>`;
+  const G = find('goalsLeaders'), A = find('assistsLeaders');
+  if (G.length || A.length || !FOTMOB[ld.code]) { $('#tabc').innerHTML = `<div class="lgrid">${col('Artilheiros', G, 'gols')}${col('Garçons', A, 'assistências')}</div>`; return; }
+  // a ESPN não tem os líderes (temporadas passadas de várias ligas): usa as listas de gols e assistências do FotMob
+  let rows = null, sea = '', sname = '', have = [];
+  try {
+    const fid = FOTMOB[ld.code], s = await fmSeason(fid), pk = fmPick(s, ld.year);
+    have = [...new Set((s.seasons || []).map(x => x.base || x.name))];
+    if (pk) {
+      sea = String(pk.sid) === String(s.sid) ? '' : String(pk.sid); sname = pk.name;
+      const [g, a] = await Promise.all(['goals', 'goal_assist'].map(f => get(fmUrl(fid, pk.sid, f), 1800000).then(d => ((d.TopLists || [])[0] || {}).StatList || []).catch(() => [])));
+      rows = {g, a};
+    }
+  } catch (e) {}
+  // copa não tem Scout: o clique abre o perfil na liga do país naquele ano (se ele não jogou nela, o perfil procura onde jogou)
+  let lgo = ld.code;
+  if (isCup(ld.code)) {
+    lgo = null; const c1 = ld.code.split('.')[0] + '.1';
+    if (scLeagues().includes(c1)) try { const s1 = await fmSeason(FOTMOB[c1]), p1 = fmPick(s1, ld.year || new Date().getFullYear()); if (p1) { lgo = c1; sea = String(p1.sid) === String(s1.sid) ? '' : String(p1.sid); } } catch (e) {}
+  }
+  if (seq !== renderSeq) return;
+  const fcol = (title, arr, unit) => {
+    if (!arr || !arr.length) return `<div class="card"><div class="card-h"><b>${title}</b></div><div class="empty">Sem dados para ${esc(String(ld.year || 'esta temporada'))}: a ESPN não publica os ${title.toLowerCase()} desta competição${rows ? ' e o FotMob não tem essa lista' : ', e o FotMob só tem listas de ' + (have.length ? esc(have.slice().sort().join(', ')) : 'nenhuma temporada')}.${!rows && have.length ? ' Nas temporadas antigas nem as páginas das partidas trazem quem marcou.' : ''}</div></div>`;
+    const mx = arr[0].StatValue || 1, link = r => lgo ? `data-scp="${r.ParticiantId}" data-lg="${lgo}" data-sea="${sea}" style="cursor:pointer"` : '';
+    const who = r => ({id: r.ParticiantId, name: r.ParticipantName, color: r.TeamColor});
+    const tm = r => `<img src="${fmLogo(r.TeamId)}" alt="" onerror="this.remove()" style="width:14px;height:14px;vertical-align:-2px;margin-right:4px">${esc(r.TeamName || '')}`;
+    const p = arr.slice(0, 3), order = [p[1], p[0], p[2]].filter(Boolean);
+    let h = `<div class="card"><div class="card-h"><b>${title}</b><span class="r">${unit} · FotMob ${esc(sname)}</span></div><div class="podium">`;
+    order.forEach(r => { const k = arr.indexOf(r) + 1; h += `<div class="pd p${k}" ${link(r)}><div class="md">${k}</div>${scAv(who(r), 'lg')}<div class="nm">${esc(r.ParticipantName)}</div><div class="tmn">${tm(r)}</div><div class="big">${num(r.StatValue)}</div><div class="tmn">${r.MatchesPlayed ? r.MatchesPlayed + ' jogos' : ''}</div></div>`; });
+    h += `</div>`;
+    arr.slice(3, 25).forEach((r, i) => { h += `<div class="lrow" ${link(r)}><span class="n">${i + 4}</span>${scAv(who(r))}<div class="who"><b>${esc(r.ParticipantName)}</b><span>${tm(r)}${r.MatchesPlayed ? ' · ' + r.MatchesPlayed + ' j' : ''}</span></div><div class="bar"><i style="width:${(r.StatValue / mx * 100).toFixed(1)}%"></i></div><span class="v">${num(r.StatValue)}</span></div>`; });
+    return h + '</div>';
+  };
+  $('#tabc').innerHTML = `<div class="lgrid">${fcol('Artilheiros', rows && rows.g, 'gols')}${fcol('Garçons', rows && rows.a, 'assistências')}</div>${rows && (rows.g.length || rows.a.length) ? `<div class="hint">A ESPN não tem os artilheiros desta temporada; a lista vem do FotMob. Clique no jogador para abrir o perfil dele no Scout nessa temporada.</div>` : ''}`;
 }
 
 /* ---------- Estatísticas avançadas (FotMob: xG, xA, chances criadas, notas...) ---------- */
@@ -2267,6 +2374,8 @@ const FM_TEAM = [
 const fmImg = id => `https://images.fotmob.com/image_resources/playerimages/${id}.png`;
 const fmLogo = id => `https://images.fotmob.com/image_resources/logo/teamlogo/${id}.png`;
 const fmPending = {};
+// competições de ano civil que o FotMob nomeia "2020/2021" (= edição 2021: jogos de dez/2020 a mai/2021)
+const FM_ENDY = new Set([9429]);
 function fmSeason(fid) {
   const k = 'cl_fm3_' + fid, c = JSON.parse(localStorage.getItem(k) || 'null');
   if (c && Date.now() - c.t < 3 * 864e5) return Promise.resolve(c);
@@ -2279,7 +2388,7 @@ function fmSeason(fid) {
     // a página traz o id de todas as temporadas ("2026/2027" → 36781, "2025/2026" → 27110...)
     // ligas com Apertura/Clausura (Argentina, México, Colômbia) têm o caminho ".../season/{id}/{fase}/arquivo.json".
     // Se existir a temporada inteira (sem a fase), usa ela; senão, cada fase vira uma "temporada" ("2026/2027 · Apertura")
-    const raw = [...html.matchAll(new RegExp(`\\{"Name":"([^"]+)","CountryCode":"[^"]*","RelativePath":"stats/${fid}/season/(\\d+)/(?:([A-Za-z]+)/)?topstats\\.json"`, 'g'))].map(x => ({base: x[1], id: x[2], grp: x[3] || ''}));
+    const raw = [...html.matchAll(new RegExp(`\\{"Name":"([^"]+)","CountryCode":"[^"]*","RelativePath":"stats/${fid}/season/(\\d+)/(?:([A-Za-z]+)/)?topstats\\.json"`, 'g'))].map(x => ({base: FM_ENDY.has(+fid) ? x[1].replace(/^\d{4}\/(\d{4})$/, '$1') : x[1], fm: x[1], id: x[2], grp: x[3] || ''}));
     if (!raw.length) throw new Error('temporada não encontrada no FotMob');
     const ids = [...new Set(raw.map(x => x.id))];
     const whole = {};
@@ -2288,9 +2397,9 @@ function fmSeason(fid) {
     }));
     const seasons = [];
     ids.forEach(id => {
-      const l = raw.filter(x => x.id === id), base = l[0].base;
-      if (!l.some(x => x.grp) || whole[id]) seasons.push({name: base, base, sid: id});
-      else l.filter(x => x.grp).forEach(x => seasons.push({name: `${base} · ${x.grp}`, base, sid: `${id}/${x.grp}`}));
+      const l = raw.filter(x => x.id === id), base = l[0].base, fm = l[0].fm;
+      if (!l.some(x => x.grp) || whole[id]) seasons.push({name: base, base, fm, sid: id});
+      else l.filter(x => x.grp).forEach(x => seasons.push({name: `${base} · ${x.grp}`, base, fm, sid: `${id}/${x.grp}`}));
     });
     const files = [...new Set([...html.matchAll(new RegExp(`stats/${fid}/season/${ids[0]}/(?:[A-Za-z]+/)?([a-z_]+)\\.json`, 'g'))].map(x => x[1]))];
     const o = {t: Date.now(), name: seasons[0].name, sid: seasons[0].sid, files, seasons};
@@ -2331,7 +2440,7 @@ async function tabStats(ld, seq) {
     <span class="hint">Fonte: FotMob · ${esc(data.LeagueName || '')} ${esc(s.name)}</span>${!isCup(ld.code) && !ld.year ? `<a class="chip" style="margin-left:auto;margin-bottom:14px" href="#/scout/${ld.code}/dispersao">◎ Scout & gráficos ›</a>` : ''}</div>
     <div class="chips">${list.map(x => `<button class="chip ${x[0] === def[0] ? 'on' : ''}" data-ss="${x[0]}">${esc(x[1])}</button>`).join('')}</div>`;
   // gráfico: xG x gols (jogadores) ou xG a favor x contra (times)
-  if (isXg && rows.length > 3) h += team && def[0] !== 'expected_goals_team' ? '' : xgScatter(rows, team, def);
+  if (isXg && rows.length > 3) h += team && def[0] !== 'expected_goals_team' ? '' : xgScatter(rows, team, def, !team && !ld.year && !isCup(ld.code) ? ld.code : null);
   if (team && /^(expected_goals_team|expected_goals_conceded_team)$/.test(def[0]) && s.files.includes('expected_goals_conceded_team') && s.files.includes('expected_goals_team')) {
     try {
       const [a, b] = await Promise.all(['expected_goals_team', 'expected_goals_conceded_team'].map(n => get(`${FM_DATA}stats/${fid}/season/${s.sid}/${n}.json`, 1800000)));
@@ -2356,7 +2465,8 @@ async function tabStats(ld, seq) {
   if (isXg) h += `<div class="hint" style="margin-top:-8px">xG (gols esperados) mede a qualidade das chances: um pênalti vale cerca de 0,76; um chute de longe, 0,03. "Dif." positivo = finalizou acima do esperado.</div>`;
   $('#tabc').innerHTML = h;
 }
-function xgScatter(rows, team, def) {
+// lk = liga do Scout para abrir o perfil ao clicar na foto (null = sem link)
+function xgScatter(rows, team, def, lk) {
   const pts = rows.slice(0, 40).filter(r => r.SubStatValue != null);
   if (pts.length < 4) return '';
   const W = 1100, H = 460, pl = 54, pr = 24, pt = 20, pb = 46;
@@ -2372,7 +2482,7 @@ function xgScatter(rows, team, def) {
   pts.forEach((r, i) => {
     const x = X(r.StatValue), y = Y(r.SubStatValue), above = r.SubStatValue >= r.StatValue;
     const img = team ? fmLogo(r.TeamId || r.ParticiantId) : fmImg(r.ParticiantId);
-    s += `<g class="pt" style="transform-origin:${x}px ${y}px"><title>${esc(r.ParticipantName)} — ${esc(def[1])} ${num(r.StatValue, 1)}, ${real.toLowerCase()} ${num(r.SubStatValue, 0)}</title>
+    s += `<g class="pt" ${lk ? `data-scp="${r.ParticiantId}" data-lg="${lk}" style="transform-origin:${x}px ${y}px;cursor:pointer"` : `style="transform-origin:${x}px ${y}px"`}><title>${esc(r.ParticipantName)} — ${esc(def[1])} ${num(r.StatValue, 1)}, ${real.toLowerCase()} ${num(r.SubStatValue, 0)}${lk ? ' · clique para abrir o perfil' : ''}</title>
       <circle cx="${x}" cy="${y}" r="15" fill="#0e1728" stroke="${above ? '#28d17c' : '#ff4f6d'}" stroke-width="2"/>
       <clipPath id="xc${i}"><circle cx="${x}" cy="${y}" r="13"/></clipPath><image href="${img}" x="${x - 13}" y="${y - 13}" width="26" height="26" clip-path="url(#xc${i})"/></g>`;
   });
@@ -2548,6 +2658,24 @@ async function viewJogadores(seq) {
   if (seq !== renderSeq || route().view !== 'jogadores') return;
   drawJogadores(st, y, data, mins || data);
 }
+// As listas do FotMob só existem para ligas e algumas copas: gols em copa nacional pequena, estadual, supercopa etc. ficam de fora
+// (Zampedri 2026: listas 34, perfil 40). O histórico de carreira da página do jogador tem jogos/gols/assistências/jogos sem sofrer
+// gol de TODAS as competições em cada temporada → corrige esses totais dos jogadores que aparecem no ranking.
+const GP_CARF = {goals: e => e.g, ast: e => e.a, ga: e => e.g + e.a, cs: e => e.cs};
+const GP_CAR = {};
+async function gpCareer(id, name) {
+  if (GP_CAR[id] !== undefined) return GP_CAR[id];
+  const k = 'cl_car_' + id;
+  try { const c = JSON.parse(localStorage.getItem(k) || 'null'); if (c && Date.now() - c.t < 12 * 36e5) return GP_CAR[id] = c.s; } catch (e) {}
+  const d = await fmPlayerJson({id, name});
+  const s = {};
+  (((d && d.careerHistory && d.careerHistory.careerItems && d.careerHistory.careerItems.senior && d.careerHistory.careerItems.senior.seasonEntries) || [])).forEach(se => {
+    (se.tournamentStats || []).forEach(t => { if (t.isFriendly) return; (s[se.seasonName] = s[se.seasonName] || []).push({lid: t.leagueId, ln: t.leagueName, ap: +t.appearances || 0, g: +t.goals || 0, a: +t.assists || 0, cs: +t.cleanSheets || 0, team: se.team, tid: se.teamId}); });
+  });
+  try { localStorage.setItem(k, JSON.stringify({t: Date.now(), s})); } catch (e) {}
+  return GP_CAR[id] = s;
+}
+const gpCarSeason = (s, y) => [...(s[`${y}/${y + 1}`] || []), ...(s[String(y)] || [])];
 function drawJogadores(st, y, data, mins) {
   // minutos e jogos de cada jogador em cada competição (lista completa de minutos)
   const M = new Map();
@@ -2578,7 +2706,19 @@ function drawJogadores(st, y, data, mins) {
     const main = by[0] ? by[0][1] : p.comps[0];
     const lg = (by.find(([c]) => !isCup(c)) || [])[0] || '';
     const teams = [...new Map(by.map(([, x]) => [x.tid, x.team])).entries()].filter(([tid]) => tid).slice(0, 3);
-    return {...p, v, min: m.min, mp: m.mp, main, lg, teams, p90: m.min ? v / m.min * 90 : 0};
+    const out = {...p, v, min: m.min, mp: m.mp, main, lg, teams, p90: m.min ? v / m.min * 90 : 0};
+    // total pelo histórico de carreira (todas as competições), só no modo Total (os minutos das copas sem lista não existem)
+    const cf = GP_CARF[st[0]], car = cf && !gpView.p90 && GP_CAR[p.id] ? gpCarSeason(GP_CAR[p.id], y) : null;
+    if (car && car.length) {
+      const tot = car.reduce((s, e) => s + cf(e), 0);
+      if (tot >= v) {
+        out.v = tot; out.car = true; out.mp = Math.max(m.mp, car.reduce((s, e) => s + e.ap, 0));
+        // mesma competição por dois times na temporada (transferência) vira um chip só
+        const by = new Map(); car.filter(e => cf(e) > 0).forEach(e => { const c = FM_CODE[e.lid] || e.ln, x = by.get(c); if (x) { x.val += cf(e); if (!x.team.includes(e.team)) x.team += ' + ' + e.team; } else by.set(c, {code: c, val: cf(e), team: e.team, tid: e.tid, stage: ''}); });
+        out.comps = [...by.values()];
+      }
+    }
+    return out;
   });
   const per = gpView.p90 && !['rat', 'min'].includes(st[0]);
   if (per) rows = rows.filter(r => r.min >= 450);
@@ -2602,6 +2742,7 @@ function drawJogadores(st, y, data, mins) {
     <div class="chips sm gpreg"><span class="k">Nível</span>${GP_REG.map(g => `<button class="chip ${gpView.reg === g[0] ? 'on' : ''}" data-greg="${g[0]}">${esc(g[1])}</button>`).join('')}</div>
     <div class="chips">${GP_STATS.map(s => `<button class="chip ${s[0] === st[0] ? 'on' : ''}" data-gs="${s[0]}">${esc(s[1])}</button>`).join('')}</div>
     <div class="card"><div class="card-h"><b>${esc(st[1])}${per ? ' por 90 minutos' : ''} · todas as competições</b><span class="r">${per ? 'mínimo de 450 minutos · ' : ''}${st[0] === 'rat' ? 'mínimo de 5 jogos com nota · média ponderada · ' : ''}top 100</span></div>
+    ${GP_CARF[st[0]] && !gpView.p90 ? `<div class="hint" id="gpCar" style="margin:8px 16px">Inclui todas as competições (copas nacionais, estaduais, supercopas…) pelo histórico de carreira de cada jogador no FotMob.</div>` : GP_CARF[st[0]] ? `<div class="hint" style="margin:8px 16px">Por 90 min: só competições com lista no FotMob (as outras não têm minutos). Em Total entram todas.</div>` : ''}
     <div class="gprow gph"><span>#</span><span></span><span>Jogador</span><span>Por competição</span><span>${esc(per ? 'p/90' : st[1].split(' ')[0])}</span><span>${esc(st[4] || '')}</span><span>Jogos</span><span>Min</span></div>`;
   rows.slice(0, 100).forEach((r, i) => {
     const comps = r.comps.slice().sort((a, b) => b.val - a.val);
@@ -2614,7 +2755,7 @@ function drawJogadores(st, y, data, mins) {
   });
   if (!rows.length) h += `<div class="empty">Nenhum jogador com esse filtro.</div>`;
   const missing = Object.keys(FOTMOB).filter(c => !data.some(d => d.code === c)).map(tag);
-  h += `</div><div class="hint">Somado de: ${[...new Set(data.map(d => tag(d.code) + (d.stage ? ' (' + d.stage + ')' : '')))].map(esc).join(', ')}.${missing.length ? ` Sem esse dado nesta temporada: ${missing.map(esc).join(', ')}.` : ''} Estaduais, Copa do Nordeste e Recopa não têm estatística de jogador no FotMob. Ligas de calendário anual (Brasil, Argentina, Colômbia, Chile, Uruguai, MLS, Japão) entram com a temporada ${y}; as europeias, com ${y}/${String(y + 1).slice(2)}. Um gol vale o mesmo em qualquer liga: para comparar níveis parecidos, use o filtro Nível.</div>`;
+  h += `</div><div class="hint">Somado de: ${[...new Set(data.map(d => tag(d.code) + (d.stage ? ' (' + d.stage + ')' : '')))].map(esc).join(', ')}.${missing.length ? ` Sem esse dado nesta temporada: ${missing.map(esc).join(', ')}.` : ''} ${GP_CARF[st[0]] && !gpView.p90 ? 'Gols, assistências e jogos sem sofrer gol também somam as competições sem lista (estaduais, Copa do Nordeste, supercopas, copas nacionais menores) pelo histórico de cada jogador; os minutos continuam só das competições com lista.' : 'Estaduais, Copa do Nordeste e Recopa não têm estatística de jogador no FotMob (só gols, assistências e jogos sem sofrer gol, no modo Total).'} Ligas de calendário anual (Brasil, Argentina, Colômbia, Chile, Uruguai, MLS, Japão) entram com a temporada ${y}; as europeias, com ${y}/${String(y + 1).slice(2)}. Um gol vale o mesmo em qualquer liga: para comparar níveis parecidos, use o filtro Nível.</div>`;
   $('#gpBody').innerHTML = h;
   // clique no jogador → perfil no Scout, na liga principal dele e na mesma temporada
   $('#gpBody').onclick = async e => {
@@ -2627,6 +2768,16 @@ function drawJogadores(st, y, data, mins) {
   document.querySelectorAll('[data-greg]').forEach(b => b.onclick = () => { gpView.reg = b.dataset.greg; drawJogadores(st, y, data, mins); });
   q.oninput = () => { gpView.q = q.value; const pos = q.selectionStart; drawJogadores(st, y, data, mins); const n = $('#gpQ'); n.focus(); n.setSelectionRange(pos, pos); };
   lg.onchange = () => { gpView.lg = lg.value; drawJogadores(st, y, data, mins); };
+  // completa (em segundo plano) os jogadores visíveis com o histórico de carreira e redesenha
+  if (GP_CARF[st[0]] && !gpView.p90) {
+    const todo = rows.slice(0, 120).filter(r => GP_CAR[r.id] === undefined);
+    if (todo.length && !drawJogadores.busy) {
+      drawJogadores.busy = true; const seq = renderSeq; let n = 0;
+      const bar = $('#gpCar'); if (bar) bar.textContent = `Somando copas sem lista no FotMob (histórico de cada jogador)… 0 de ${todo.length}`;
+      pool(todo, 6, async r => { try { await gpCareer(r.id, r.name); } catch (e) { GP_CAR[r.id] = null; } const b = $('#gpCar'); if (b) b.textContent = `Somando copas sem lista no FotMob (histórico de cada jogador)… ${++n} de ${todo.length}`; })
+        .then(() => { drawJogadores.busy = false; if (seq === renderSeq && route().view === 'jogadores' && (gpView.y || curYear()) === y && (GP_STATS.find(s => s[0] === gpView.stat) || GP_STATS[0]) === st) drawJogadores(st, y, data, mins); });
+    }
+  }
 }
 
 /* ---------- Gráficos SVG ---------- */
@@ -2747,10 +2898,22 @@ function tabRaioX(ld) {
     ${noWin && noWin.n > 2 ? `<div class="fact click" data-team="${noWin.id}"><div class="k">Maior jejum de vitórias</div><div class="v" style="color:var(--l)">${noWin.n} jogos</div><div class="s">${crest(noWin.id)}${esc(TEAMS[noWin.id]?.name)}</div></div>` : ''}
   </div>`;
   // dispersão ataque x defesa
-  const entries = ld.groups.flatMap(g => g.entries).filter(e => e.s.gamesPlayed > 0);
+  // todos os jogos disputados (fase de grupos + mata-mata); a tabela só tem quem está nos grupos
+  const acc = new Map();
+  (ld.evs || []).filter(e => played(e)).forEach(e => [[e.home, e.away], [e.away, e.home]].forEach(([a, b]) => {
+    const sa = parseInt(a.score), sb = parseInt(b.score); if (isNaN(sa) || isNaN(sb)) return;
+    const o = acc.get(a.id) || {id: a.id, name: a.name, gp: 0, f: 0, ag: 0}; o.gp++; o.f += sa; o.ag += sb; acc.set(a.id, o);
+  }));
+  const fromEvs = acc.size >= 3;
+  const entries = fromEvs ? [...acc.values()].map(o => ({id: o.id, name: TEAMS[o.id] ? TEAMS[o.id].name : o.name, full: TEAMS[o.id] && TEAMS[o.id].full, s: {gamesPlayed: o.gp, pointsFor: o.f, pointsAgainst: o.ag}}))
+    : ld.groups.flatMap(g => g.entries).filter(e => e.s.gamesPlayed > 0);
   if (entries.length > 2) {
     const W = 1100, H = 560, pl = 60, pr = 30, pt = 30, pb = 50;
     const gf = entries.map(e => e.s.pointsFor / e.s.gamesPlayed), ga = entries.map(e => e.s.pointsAgainst / e.s.gamesPlayed);
+    // times com a mesma média ficavam um em cima do outro: espalha os repetidos num pequeno círculo
+    const same = new Map(); entries.forEach((e, i) => { const k = gf[i].toFixed(3) + '|' + ga[i].toFixed(3); same.set(k, [...(same.get(k) || []), i]); });
+    const off = entries.map(() => [0, 0]);
+    same.forEach(ix => { if (ix.length < 2) return; ix.forEach((i, j) => { const a = j / ix.length * Math.PI * 2; off[i] = [Math.cos(a) * 17, Math.sin(a) * 17]; }); });
     const x0 = Math.max(0, Math.min(...gf) - .2), x1 = Math.max(...gf) + .2, y0 = Math.max(0, Math.min(...ga) - .2), y1 = Math.max(...ga) + .2;
     const X = v => pl + (v - x0) / (x1 - x0) * (W - pl - pr), Y = v => pt + (v - y0) / (y1 - y0) * (H - pt - pb); // menos sofridos = mais alto
     const ax = gf.reduce((a,b) => a + b, 0) / gf.length, ay = ga.reduce((a,b) => a + b, 0) / ga.length;
@@ -2762,9 +2925,10 @@ function tabRaioX(ld) {
       <text class="qlab" x="${W - pr - 10}" y="${H - pb - 12}" text-anchor="end">Jogo aberto</text><text class="qlab" x="${pl + 10}" y="${H - pb - 12}">Em apuros</text>`;
     s += `<text class="ax" x="${(pl + W - pr) / 2}" y="${H - 6}" text-anchor="middle">Gols marcados por jogo →</text><text class="ax" transform="translate(16 ${(pt + H - pb) / 2}) rotate(-90)" text-anchor="middle">← Gols sofridos por jogo (menos = mais alto)</text>`;
     entries.forEach((e, i) => {
-      s += `<g class="pt" data-team="${e.id}" style="transform-origin:${X(gf[i])}px ${Y(ga[i])}px"><title>${esc(e.full || e.name)} — ${num(gf[i], 2)} marcados, ${num(ga[i], 2)} sofridos por jogo</title><image href="${crestSrc(e.id, 64)}" x="${X(gf[i]) - 15}" y="${Y(ga[i]) - 15}" width="30" height="30"/></g>`;
+      const px = X(gf[i]) + off[i][0], py = Y(ga[i]) + off[i][1];
+      s += `<g class="pt" data-team="${e.id}" style="transform-origin:${px}px ${py}px"><title>${esc(e.full || e.name)} — ${num(gf[i], 2)} marcados, ${num(ga[i], 2)} sofridos por jogo (${e.s.gamesPlayed} ${e.s.gamesPlayed === 1 ? 'jogo' : 'jogos'})</title><image href="${crestSrc(e.id, 64)}" x="${px - 15}" y="${py - 15}" width="30" height="30"/></g>`;
     });
-    h += `<div class="card"><div class="card-h"><b>Ataque x Defesa</b><span class="r">média por jogo · linhas tracejadas = média da liga</span></div><div class="card-b"><svg class="chart scat" viewBox="0 0 ${W} ${H}">${s}</svg></div></div>`;
+    h += `<div class="card"><div class="card-h"><b>Ataque x Defesa</b><span class="r">${entries.length} times · média por jogo${fromEvs && isCup(ld.code) ? ', grupos e mata-mata' : ''} · linhas tracejadas = média</span></div><div class="card-b"><svg class="chart scat" viewBox="0 0 ${W} ${H}">${s}</svg></div></div>`;
   }
   // casa x fora
   const ha = {};
@@ -2862,6 +3026,33 @@ const SLAB = {STRT: 'Titular', APP: 'Jogos', G: 'Gols', A: 'Assist.', SHOT: 'Chu
 const CW = 'https://site.web.api.espn.com/apis/common/v3/sports/soccer/';
 const ftCm = s => { const m = /(\d+)'\s*(\d+)/.exec(s || ''); return m ? Math.round((+m[1] * 12 + +m[2]) * 2.54) : null; };
 const lbKg = s => { const m = /([\d.]+)\s*lbs/.exec(s || ''); return m ? Math.round(+m[1] * .4536) : null; };
+// jogador da ESPN → perfil no Scout (FotMob): procura pelo nome (e time) na liga do jogo, na liga aberta e nas já carregadas
+async function goScout(name, team, code, btn) {
+  const ok = scLeagues();
+  const codes = [...new Set([code, LD && LD.code, ...Object.keys(SC_BY).map(k => k.split('|')[0])].filter(c => c && ok.includes(c)))];
+  if (btn) { btn.disabled = true; btn.textContent = 'Procurando no Scout…'; }
+  const last = s => String(s || '').trim().split(/\s+/).slice(-1)[0];
+  const find = D => {
+    let best = null, bs = 0;
+    D.players.forEach(p => {
+      const ns = Math.max(nameSim(p.name, name), nameSim(last(p.name), last(name)) * .8), ts = team && nameSim(p.team, team) >= .5;
+      const sc = ns >= .99 || (ns >= .5 && ts) ? ns + (ts ? .3 : 0) : 0;
+      if (sc > bs) { bs = sc; best = p; }
+    });
+    return best;
+  };
+  // temporada atual; se ele ainda não jogou nela (chegou no meio do ano, lesão…), a anterior
+  for (const pass of [0, 1]) for (const c of codes) {
+    try {
+      let sid = '';
+      if (pass) { const s = await fmSeason(FOTMOB[c]); if (!s.seasons || !s.seasons[1]) continue; sid = String(s.seasons[1].sid); }
+      const best = find(await scoutData(c, null, sid || undefined));
+      if (best) { scView.sea[c] = sid; closeAll(); location.hash = `#/scout/${c}/perfil/${best.id}`; if (pass) toast(`${esc(best.name)} ainda não jogou nesta temporada: abrindo a anterior.`); return; }
+    } catch (e) {}
+  }
+  if (btn) { btn.disabled = false; btn.textContent = '📊 Ir para Scout & Gráficos'; }
+  toast(`Não achei ${esc(name)} no Scout & Gráficos (só ligas com estatísticas do FotMob; copas e estaduais não têm).`);
+}
 async function openPlayer(id, code) {
   const modal = $('#modal');
   modal.innerHTML = `<button class="x" data-close>✕</button><div style="padding:30px"><div class="sk" style="height:160px;margin-bottom:16px"></div><div class="sk" style="height:320px"></div></div>`;
@@ -2882,7 +3073,8 @@ async function openPlayer(id, code) {
       <div class="av big">${esc(initials(a.displayName))}<img src="https://a.espncdn.com/i/headshots/soccer/players/full/${a.id}.png" onerror="this.remove()" alt=""></div>
       <div><div class="kicker">${esc(posPt(a.position?.displayName || ''))}${a.displayJersey ? ' · ' + esc(a.displayJersey) : ''}</div><h2 class="pn">${esc(a.displayName)}</h2>
         <div class="pteam" ${team.id && LD && LD.code === lg ? `data-team="${team.id}"` : ''}>${team.id ? crest(team.id) : ''}<span>${esc(team.displayName || '')}</span></div>
-        <div class="pbio">${a.flag?.href ? `<img src="${esc(a.flag.href)}" alt="">` : ''}${esc(a.citizenship || '')}${a.age ? ` · ${a.age} anos` : ''}${a.displayDOB ? ` (${esc(a.displayDOB)})` : ''}${cm ? ` · ${cm} cm` : ''}${kg ? ` · ${kg} kg` : ''}</div></div></div></div><div class="mb">`;
+        <div class="pbio">${a.flag?.href ? `<img src="${esc(a.flag.href)}" alt="">` : ''}${esc(a.citizenship || '')}${a.age ? ` · ${a.age} anos` : ''}${a.displayDOB ? ` (${esc(a.displayDOB)})` : ''}${cm ? ` · ${cm} cm` : ''}${kg ? ` · ${kg} kg` : ''}</div>
+        <button class="chip pscout" data-pscout="${esc(a.displayName || '')}" data-pst="${esc(team.displayName || '')}" data-lg="${esc(lg || '')}">📊 Ir para Scout &amp; Gráficos</button></div></div></div><div class="mb">`;
   // temporada por competição
   const os = ov.status === 'fulfilled' ? ov.value.statistics : null;
   if (os && (os.splits || []).length) {
@@ -3054,7 +3246,7 @@ function drawMatchTab() {
       h += `<div><div class="bench"><h4 style="margin-bottom:8px">${crest(t.id)}${esc(t.short)} · últimos jogos</h4></div>`;
       (lf.events || []).forEach(ev => {
         const r = ev.gameResult === 'W' ? 'W' : ev.gameResult === 'L' ? 'L' : 'D';
-        h += `<div class="r"><span class="fp ${r}">${{W:'V',D:'E',L:'D'}[r]}</span><span style="font-weight:700;font-family:var(--disp);font-size:16px">${esc(ev.score || '')}</span><span style="color:var(--mut)">${ev.atVs === '@' ? 'em' : 'x'}</span>${crest(ev.opponent?.id)}<span>${esc(ev.opponent?.displayName || ev.opponent?.abbreviation || '')}</span><span class="d">${ev.gameDate ? fmtDay(new Date(ev.gameDate)) : ''}</span></div>`;
+        h += `<div class="r ${ev.id ? 'clk' : ''}" ${ev.id ? `data-ev="${esc(ev.id)}" data-lg="${esc(MM.code || '')}" title="Abrir a partida"` : ''}><span class="fp ${r}">${{W:'V',D:'E',L:'D'}[r]}</span><span style="font-weight:700;font-family:var(--disp);font-size:16px">${esc(ev.score || '')}</span><span style="color:var(--mut)">${ev.atVs === '@' ? 'em' : 'x'}</span>${crest(ev.opponent?.id)}<span>${esc(ev.opponent?.displayName || ev.opponent?.abbreviation || '')}</span><span class="d">${ev.gameDate ? fmtDay(new Date(ev.gameDate)) : ''}</span></div>`;
       });
       h += `</div>`;
     });
@@ -3195,7 +3387,7 @@ function drawLineups() {
 const FM_SLUG = {47:'premier-league',87:'laliga',55:'serie',54:'bundesliga',53:'ligue-1',57:'eredivisie',61:'liga-portugal',268:'serie',8814:'serie-b',112:'liga-profesional',
   130:'mls',230:'liga-mx',536:'saudi-pro-league',42:'champions-league',73:'europa-league',10216:'conference-league',45:'copa-libertadores',299:'copa-sudamericana',48:'championship',
   71:'super-lig',64:'premiership',40:'first-division',135:'super-league-1',274:'primera',273:'liga-de-primera',161:'liga-auf-uruguaya',223:'j-league',9067:'copa-do-brasil',140:'laliga2',
-  146:'2-bundesliga',132:'fa-cup',133:'efl-cup',138:'copa-del-rey',141:'coppa-italia',209:'dfb-pokal',186:'taca-de-portugal',78:'fifa-club-world-cup',9305:'copa-argentina'};
+  146:'2-bundesliga',132:'fa-cup',133:'efl-cup',138:'copa-del-rey',141:'coppa-italia',209:'dfb-pokal',186:'taca-de-portugal',78:'fifa-club-world-cup',9305:'copa-argentina',131:'liga-1',246:'serie',144:'primera-division',199:'division-profesional',10273:'mineiro',10272:'carioca',9429:'copa-do-nordeste'};
 const FM_WWW = 'https://www.fotmob.com';
 // o CDN do FotMob às vezes entrega cópias guardadas sem o cabeçalho CORS; um parâmetro próprio (do dia) evita essas cópias
 const fmUrlOf = path => FM_WWW + path + (path.includes('?') ? '&' : '?') + 'cl=' + ymd(new Date());
@@ -3240,7 +3432,7 @@ function teamSim(espnId, names) {
 async function fmLeague(code, year) {
   const fid = FOTMOB[code]; if (!fid) throw new Error('competição sem FotMob');
   let q = '';
-  if (year) { const s = await fmSeason(fid), pk = fmPick(s, year); if (!pk) throw new Error('temporada sem dados no FotMob'); if (pk.sid !== s.sid) q = '?season=' + encodeURIComponent(pk.name); }
+  if (year) { const s = await fmSeason(fid), pk = fmPick(s, year); if (!pk) throw new Error('temporada sem dados no FotMob'); if (pk.sid !== s.sid) q = '?season=' + encodeURIComponent(pk.fm && pk.name === pk.base ? pk.fm : pk.name); }
   const pp = await fmPage(`/leagues/${fid}/overview/${FM_SLUG[fid] || 'x'}${q}`, 600000);
   if (pp._lg) return pp._lg;
   const matches = (pp.fixtures && pp.fixtures.allMatches) || [];
@@ -3479,7 +3671,8 @@ function fmH2H() {
     <div class="kicker" style="margin-bottom:8px">${fin.length} jogos no histórico do FotMob</div>`;
   fin.forEach(x => {
     const d = new Date(x.time ? x.time.utcTime : x.status.utcTime);
-    h += `<div class="h2hr"><span class="d">${d.toLocaleDateString('pt-BR', {day: '2-digit', month: 'short', year: 'numeric'}).replace('.', '')}</span><span class="lg">${esc(x.league ? x.league.name : '')}</span>
+    const mid = x.id || x.matchId || String(x.matchUrl || '').split('#')[1];
+    h += `<div class="h2hr ${mid ? 'clk' : ''}" ${mid ? `data-fmfx="${mid}" data-lid="${x.league ? x.league.id : ''}" data-t="${+d}" data-tid="${T[0].id}" title="Abrir a partida"` : ''}><span class="d">${d.toLocaleDateString('pt-BR', {day: '2-digit', month: 'short', year: 'numeric'}).replace('.', '')}</span><span class="lg">${esc(x.league ? x.league.name : '')}</span>
       <span class="t r">${esc(x.home.name)}<img src="${fmLogo(x.home.id)}" alt="" onerror="this.style.visibility='hidden'"></span><b>${esc(String(x.status.scoreStr || '').replace(/\s/g, ''))}</b><span class="t"><img src="${fmLogo(x.away.id)}" alt="" onerror="this.style.visibility='hidden'">${esc(x.away.name)}</span></div>`;
   });
   return h;
@@ -3536,7 +3729,7 @@ function fxBox(f, title) {
 const fxAttr = f => f.ev ? `data-ev="${f.ev.id}" data-lg="${f.ev.code}"` : `data-fmfx="${f.fm.id}" data-lid="${f.lid || ''}" data-t="${+f.date}"`;
 function drawTime() {
   const {code, id, fm} = TP, ld = LD, t = TEAMS[id] || {};
-  if (teamView.tab === 'perfil' && (!FOTMOB[code] || fm === null)) teamView.tab = 'tabela';
+  if ((teamView.tab === 'perfil' || teamView.tab === 'temp') && (!FOTMOB[code] || fm === null)) teamView.tab = 'tabela';
   const T = fm && fm.T, det = T && T.details;
   const fx = teamFixtures(), now = Date.now();
   const past = fx.filter(f => f.done).sort((a, b) => b.date - a.date), next = fx.filter(f => !f.done).sort((a, b) => a.date - b.date);
@@ -3556,7 +3749,7 @@ function drawTime() {
       <div class="tlc"><div class="seg">${[['fim', 'Encerrados'], ['prox', 'Próximos']].map(([k, l]) => `<button class="${teamView.part === k ? 'on' : ''}" data-tpart="${k}">${l}</button>`).join('')}</div>
       <span class="pg"><button class="arr" data-tpg="-1">‹</button><button class="arr" data-tpg="1">›</button></span></div><div id="tfx"></div>
       <div class="kicker" style="margin:16px 16px 8px">Forma recente</div><div class="tform">${past.slice(0, 5).reverse().map(f => { const opp = String(f.h.id) === String(fm ? fm.ref.id : id) ? f.a : f.h; return `<div ${fxAttr(f)} title="${esc(f.h.name)} ${esc(f.sc)} ${esc(f.a.name)}"><span class="fp ${f.r}">${esc(f.sc.replace(/\s/g, ''))}</span><img src="${esc(opp.logo)}" alt="" onerror="this.style.visibility='hidden'"></div>`; }).join('')}</div></aside>
-    <section class="tright"><div class="tabs">${[...(FOTMOB[code] && fm !== null ? [['perfil', 'Visão geral']] : []), ['tabela', 'Classificação'], ['stats', 'Estatísticas'], ['jog', 'Jogadores'], ['det', 'Detalhes']].map(([k, l]) => `<button class="tab ${teamView.tab === k ? 'on' : ''}" data-ttab="${k}">${l}</button>`).join('')}</div><div id="ttc"></div></section></div>`;
+    <section class="tright"><div class="tabs">${[...(FOTMOB[code] && fm !== null ? [['perfil', 'Visão geral'], ['temp', 'Temporada']] : []), ['tabela', 'Classificação'], ['stats', 'Estatísticas'], ['jog', 'Jogadores'], ['det', 'Detalhes']].map(([k, l]) => `<button class="tab ${teamView.tab === k ? 'on' : ''}" data-ttab="${k}">${l}</button>`).join('')}</div><div id="ttc"></div></section></div>`;
   $('#app').innerHTML = h;
   drawTeamFx(past, next);
   drawTeamTab();
@@ -3578,8 +3771,8 @@ function drawTeamFx(past, next) {
 }
 function drawTeamTab() {
   const tab = teamView.tab, el = $('#ttc'); if (!el) return;
-  if (tab === 'perfil') {
-    if (FOTMOB[TP.code] && TP.fm) return teamPerfil();
+  if (tab === 'perfil' || tab === 'temp') {
+    if (FOTMOB[TP.code] && TP.fm) return tab === 'temp' ? teamSeason() : teamPerfil();
     if (FOTMOB[TP.code] && TP.fm === undefined) { el.innerHTML = `<div class="sk" style="height:480px"></div>`; return; }
     teamView.tab = 'tabela';
   }
@@ -3722,14 +3915,15 @@ function teamDetails() {
   return h;
 }
 // abre um jogo do FotMob: procura o mesmo jogo na ESPN (mesma data e horário) para abrir o modal
-async function openFmFixture(fmId, lid, t) {
+async function openFmFixture(fmId, lid, t, tid) {
   const code = FM_CODE[lid];
   const d = new Date(+t);
+  tid = tid || (TP && TP.id);
   if (code) {
     for (const day of [d, new Date(+d - 864e5), new Date(+d + 864e5)]) {
       try {
         const sb = await get(sbUrl(code, ymd(day)), 600000);
-        const ev = (sb.events || []).find(ev => Math.abs(new Date(ev.date) - d) < 4 * 36e5 && ev.competitions[0].competitors.some(c => c.team && c.team.id === TP.id));
+        const ev = (sb.events || []).find(ev => Math.abs(new Date(ev.date) - d) < 4 * 36e5 && ev.competitions[0].competitors.some(c => c.team && String(c.team.id) === String(tid)));
         if (ev) { openMatch(code, ev.id); return; }
       } catch (e) {}
     }
@@ -4130,7 +4324,7 @@ function scoutData(code, onProg, sid) {
     const s = {...s0, sid: pick ? pick.sid : s0.sid, name: pick ? pick.name : s0.name}, key = fid + '|' + s.sid;
     if (SC_CACHE[key]) return SC_CACHE[key];
     const want = [...new Set(['mins_played', ...SC_STATS.map(st => st.src || st.k), 'possession_percentage_team'])].filter(f => s.files.includes(f));
-    if (!want.includes('mins_played')) throw new Error('o FotMob não publicou os minutos jogados desta temporada');
+    if (!want.includes('mins_played')) throw new Error('o FotMob só publica gols, assistências e cartões desta liga nesta temporada — sem minutos jogados e estatísticas detalhadas, não dá para montar o Scout');
     const L = {}; let n = 0;
     await pool(want, 8, async f => {
       try { const d = await get(fmUrl(fid, s.sid, f), 1800000); L[f] = ((d.TopLists || [])[0] || {}).StatList || []; } catch (e) {}
@@ -4511,10 +4705,14 @@ const TM_STATS = [ // arquivo, rótulo, curto, já vem por jogo?, menos é melho
   ['accurate_cross_team', 'Cruzamentos certos', 'Cruzam.', 1], ['accurate_long_balls_team', 'Bolas longas certas', 'B. longas', 1], ['corner_taken_team', 'Escanteios', 'Escanteios', 0],
   ['total_tackle_team', 'Desarmes', 'Desarmes', 1], ['interception_team', 'Interceptações', 'Intercept.', 1], ['_defact', 'Desarmes + interceptações', 'Ações def.', 1], ['effective_clearance_team', 'Cortes', 'Cortes', 1],
   ['saves_team', 'Defesas do goleiro', 'Defesas', 1, 1], ['fk_foul_lost_team', 'Faltas cometidas', 'Faltas', 1, 1], ['clean_sheet_team', 'Jogos sem sofrer gol', 'Sem sofrer', 0], ['rating_team', 'Nota FotMob', 'Nota', 1]];
-async function teamData(fid) {
-  const s = await fmSeason(fid), key = 'T|' + fid + '|' + s.sid;
+async function teamData(fid, sid) {
+  const s0 = await fmSeason(fid), pick = sid ? (s0.seasons || []).find(x => String(x.sid) === String(sid)) : null;
+  const s = pick ? {...s0, sid: pick.sid, name: pick.name} : s0, key = 'T|' + fid + '|' + s.sid;
   if (SC_CACHE[key]) return SC_CACHE[key];
-  const files = s.files.filter(f => /_team(_match)?$/.test(f));
+  // a lista de arquivos é da temporada mais nova (pode estar vazia, ex.: Copa do Brasil 2027 recém-criada):
+  // em outra temporada, ou sem lista, tenta os arquivos de time conhecidos (os que não existem dão erro e ficam de fora)
+  let files = s.files.filter(f => /_team(_match)?$/.test(f));
+  if (pick && String(pick.sid) !== String(s0.sid) || !files.length) files = [...new Set([...files, ...TM_STATS.map(x => x[0]).filter(k => /_team(_match)?$/.test(k)), 'goals_team_match', 'expected_goals_team', 'accurate_pass_team', 'possession_percentage_team'])];
   const L = {};
   await pool(files, 8, async f => { try { const d = await get(fmUrl(fid, s.sid, f), 1800000); L[f] = ((d.TopLists || [])[0] || {}).StatList || []; } catch (e) {} });
   const T = new Map();
@@ -4530,16 +4728,354 @@ async function teamData(fid) {
     });
     t.m = out;
   });
-  return SC_CACHE[key] = {season: s.name, teams: [...T.values()], files};
+  return SC_CACHE[key] = {season: s.name, sid: s.sid, teams: [...T.values()], files};
+}
+/* ---------- Temporada do time jogo a jogo (todas as competições) ---------- */
+// estatísticas de time de cada partida: página /match/{id} do FotMob (content.stats.Periods.All); [casa, fora] = [[valor, total], ...]
+const TS_KEYS = ['expected_goals', 'total_shots', 'ShotsOnTarget', 'BallPossesion', 'big_chance', 'accurate_passes', 'touches_opp_box', 'corners'];
+const TS_MEM = {};
+async function tmMatchStats(mid) {
+  if (TS_MEM[mid] !== undefined) return TS_MEM[mid];
+  const k = 'cl_tms_' + mid;
+  try { const c = JSON.parse(localStorage.getItem(k) || 'null'); if (c) return TS_MEM[mid] = c.none ? null : c; } catch (e) {}
+  const path = '/match/' + mid;
+  let pp; try { pp = await fmPage(path, 600000); } finally { fmPP.delete(fmUrlOf(path)); } // página de ~1 MB: não guarda na memória
+  const c = pp && pp.content, P = c && c.stats && c.stats.Periods && c.stats.Periods.All, o = {};
+  if (P) (P.stats || []).forEach(g => (g.stats || []).forEach(s => {
+    if (s && TS_KEYS.includes(s.key) && !(s.key in o) && Array.isArray(s.rawStats) && s.rawStats[0] && s.rawStats[1]) o[s.key] = s.rawStats.map(r => [+r.value, r.total != null ? +r.total : null]);
+  }));
+  const out = Object.keys(o).length ? o : {none: 1};
+  if (c) try { localStorage.setItem(k, JSON.stringify(out)); } catch (e) {}
+  return TS_MEM[mid] = out.none ? null : out;
+}
+const tsv = (a, i) => a && a[i] && !isNaN(a[i][0]) ? a[i][0] : null;
+// indicadores: f(stats, eu, adversário, [gols pró, gols contra]); low = quanto menor, melhor; sg = valor com sinal (saldo)
+const TS_IND = [
+  {k: 'xgd', l: 'Saldo de xG', sg: 1, dec: 2, d: 'Gols esperados criados menos os cedidos. Acima de zero, o {t} criou mais (em qualidade de chance) do que deu ao adversário.', f: (s, m, o) => tsv(s.expected_goals, m) == null ? null : tsv(s.expected_goals, m) - tsv(s.expected_goals, o)},
+  {k: 'xg', l: 'xG criado', dec: 2, d: 'Gols esperados nas finalizações do {t}: a qualidade das chances que ele criou.', f: (s, m) => tsv(s.expected_goals, m)},
+  {k: 'xga', l: 'xG cedido', dec: 2, low: 1, d: 'Gols esperados nas finalizações do adversário. Quanto menor, melhor.', f: (s, m, o) => tsv(s.expected_goals, o)},
+  {k: 'gd', l: 'Saldo de gols', sg: 1, dec: 0, nost: 1, d: 'Gols marcados menos sofridos em cada jogo.', f: (s, m, o, g) => g[0] - g[1]},
+  {k: 'gf', l: 'Gols marcados', dec: 0, nost: 1, d: 'Gols do {t} em cada jogo.', f: (s, m, o, g) => g[0]},
+  {k: 'ga', l: 'Gols sofridos', dec: 0, nost: 1, low: 1, d: 'Gols sofridos pelo {t}. Quanto menor, melhor.', f: (s, m, o, g) => g[1]},
+  {k: 'sh', l: 'Finalizações', dec: 0, d: 'Chutes do {t} por jogo.', f: (s, m) => tsv(s.total_shots, m)},
+  {k: 'sha', l: 'Finalizações sofridas', dec: 0, low: 1, d: 'Chutes do adversário. Quanto menor, melhor.', f: (s, m, o) => tsv(s.total_shots, o)},
+  {k: 'sot', l: 'Chutes no gol', dec: 0, d: 'Finalizações do {t} que foram no alvo.', f: (s, m) => tsv(s.ShotsOnTarget, m)},
+  {k: 'bc', l: 'Grandes chances criadas', dec: 0, d: 'Chances claras de gol do {t}.', f: (s, m) => tsv(s.big_chance, m)},
+  {k: 'bca', l: 'Grandes chances cedidas', dec: 0, low: 1, d: 'Chances claras do adversário. Quanto menor, melhor.', f: (s, m, o) => tsv(s.big_chance, o)},
+  {k: 'box', l: 'Toques na área adversária', dec: 0, d: 'Quantas vezes o {t} tocou na bola dentro da área do rival.', f: (s, m) => tsv(s.touches_opp_box, m)},
+  {k: 'poss', l: 'Posse de bola', dec: 0, u: '%', d: 'Percentual de posse do {t}.', f: (s, m) => tsv(s.BallPossesion, m)},
+  {k: 'pp', l: 'Precisão de passe', dec: 1, u: '%', d: 'Passes certos sobre o total de passes do {t}.', f: (s, m) => { const a = s.accurate_passes && s.accurate_passes[m]; return a && a[1] ? a[0] / a[1] * 100 : null; }},
+  {k: 'cor', l: 'Escanteios', dec: 0, d: 'Escanteios a favor do {t}.', f: (s, m) => tsv(s.corners, m)}];
+const lcf = s => s.charAt(0).toLowerCase() + s.slice(1); // 'Saldo de xG' → 'saldo de xG' (siglas intactas)
+const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+// a página do time no FotMob só lista os jogos dos últimos meses: a temporada inteira vem da página de cada competição
+// (liga, copas do país, continentais e estaduais conhecidos), filtrada pelo time e pela janela da temporada da liga
+const TS_CONF = {conmebol: ['bra', 'arg', 'col', 'chi', 'uru', 'par', 'per', 'ecu', 'bol', 'ven'], uefa: ['eng', 'esp', 'ita', 'ger', 'fra', 'por', 'ned', 'tur', 'sco', 'bel', 'gre'], concacaf: ['usa', 'mex']};
+const TS_STATE = {bra: [10273, 10272]};
+async function teamSeasonFixtures(tp, onProg) {
+  if (tp._tsfx) return tp._tsfx;
+  const me = String(tp.fm.ref.id), ctry = tp.code.split('.')[0], mainFid = FOTMOB[tp.code];
+  const base = teamFixtures().filter(f => f.fm);
+  const conf = Object.keys(TS_CONF).find(k => TS_CONF[k].includes(ctry));
+  const fids = new Set([String(mainFid)]);
+  base.forEach(f => { if (f.lid && FM_SLUG[f.lid] && !/friendl|amist/i.test(f.comp)) fids.add(String(f.lid)); });
+  Object.entries(FOTMOB).forEach(([c, f]) => { const p = c.split('.')[0]; if (isCup(c) && (p === ctry || (conf && p === conf))) fids.add(String(f)); });
+  (TS_STATE[ctry] || []).forEach(f => fids.add(String(f)));
+  // temporada da liga principal: ano (ou "2026/2027") → janela de datas
+  let year = new Date().getFullYear(), lo = -Infinity, hi = Infinity;
+  try { const s = await fmSeason(mainFid), nm = (s.seasons && s.seasons[0] && (s.seasons[0].base || s.seasons[0].name)) || s.name || ''; year = parseInt(nm) || year;
+    const ms = await fmCompMatches(mainFid, year), ds = ms.map(m => +new Date(m.status && m.status.utcTime)).filter(x => !isNaN(x));
+    if (ds.length) { lo = Math.min(...ds) - 45 * 864e5; hi = Math.max(...ds) + 25 * 864e5; } } catch (e) {}
+  const got = new Map(base.map(f => [String(f.fm.id), f])); let n = 0; const fail = [];
+  // a página da competição às vezes falha (rede/CDN do FotMob): tenta de novo e, por fim, a página atual sem escolher a temporada
+  const compMatches = async fid => {
+    for (let k = 0; k < 2; k++) { try { const ms = await fmCompMatches(+fid, year); if (ms.length) return ms; break; } catch (e) { await new Promise(r => setTimeout(r, 600)); } }
+    // lista de temporadas sem esse ano (cache antigo, copa com temporada nova aberta): pede o ano direto e, por fim, a página atual
+    for (const q of [`?season=${year}`, '']) {
+      try { const pp = await fmPage(`/leagues/${fid}/overview/${FM_SLUG[fid] || 'x'}${q}`, 3600000), ms = (pp.fixtures && pp.fixtures.allMatches) || []; if (ms.length) return ms; } catch (e) { if (!q) throw e; }
+    }
+    return [];
+  };
+  await pool([...fids], 4, async fid => {
+    try {
+      const ms = await compMatches(fid), name = (Object.entries(FOTMOB).find(([c, f]) => String(f) === fid) || [])[0];
+      const cname = (base.find(f => String(f.lid) === fid) || {}).comp || (name && LEAGUES[name] ? LEAGUES[name].name : ({10273: 'Mineiro', 10272: 'Carioca'})[fid] || '');
+      // mata-mata (o FotMob só às vezes preenche eliminatedTeamId): se a competição seguiu depois do último jogo do time, ele caiu;
+      // se esse último jogo foi a final, o agregado da final diz campeão ou vice
+      const tm = m => +new Date(m.status && m.status.utcTime), isMe = m => m.home && m.away && (String(m.home.id) === me || String(m.away.id) === me);
+      let markId = null, markV = null;
+      if (ms.some(m => /final|round of|quarter|semi|play-?off/i.test(String(m.round || m.roundName || '')))) {
+        const mine = ms.filter(isMe).filter(m => !(m.status && m.status.cancelled)), myF = mine.filter(m => m.status && m.status.finished).sort((a, b) => tm(a) - tm(b)), myLast = myF[myF.length - 1];
+        if (myLast && !mine.some(m => !m.status.finished)) {
+          const later = ms.some(m => !(m.status && m.status.cancelled) && tm(m) > tm(myLast) + 36 * 36e5);
+          const rd = String(myLast.round || ''), isFinal = !later && /final/i.test(rd) && !/semi|quarter|8th|16th|round of|1\/\d/i.test(rd);
+          if (isFinal) {
+            let my = 0, op = 0; mine.filter(m => String(m.round || '') === rd).forEach(m => { const sc = String(m.status.scoreStr || '').split('-').map(x => parseInt(x)), h = String(m.home.id) === me; if (!isNaN(sc[0])) { my += h ? sc[0] : sc[1]; op += h ? sc[1] : sc[0]; } });
+            const el = myLast.eliminatedTeamId != null ? String(myLast.eliminatedTeamId) : null;
+            markV = el ? (el === me ? 'vice' : 'champ') : my > op ? 'champ' : my < op ? 'vice' : null;
+          } else if (later) markV = 'out';
+          markId = String(myLast.id);
+        }
+      }
+      ms.forEach(m => {
+        if (!isMe(m)) return;
+        const mark = markV && String(m.id) === markId ? markV : null;
+        if (got.has(String(m.id))) { if (mark) got.get(String(m.id)).mark = mark; return; }
+        const t = +new Date(m.status && m.status.utcTime); if (isNaN(t) || t < lo || t > hi || (m.status && m.status.cancelled)) return;
+        const st = m.status || {}, home = String(m.home.id) === me, sc = String(st.scoreStr || '').split('-').map(x => parseInt(x)), my = home ? sc[0] : sc[1], op = home ? sc[1] : sc[0];
+        got.set(String(m.id), {fm: {id: m.id}, date: new Date(t), done: !!st.finished, live: false, comp: cname, lid: +fid,
+          h: {id: m.home.id, name: m.home.name, logo: fmLogo(m.home.id)}, a: {id: m.away.id, name: m.away.name, logo: fmLogo(m.away.id)}, sc: st.scoreStr || '', r: !st.finished || isNaN(my) ? null : my > op ? 'W' : my < op ? 'L' : 'D', mark});
+      });
+    } catch (e) { const nm = (base.find(f => String(f.lid) === fid) || {}).comp || (Object.entries(FOTMOB).find(([c, f]) => String(f) === fid) || [])[0]; if (base.some(f => String(f.lid) === fid) || String(fid) === String(mainFid)) fail.push(LEAGUES[nm] ? LEAGUES[nm].name : nm || fid); }
+    onProg && onProg(++n, fids.size);
+  });
+  const out = [...got.values()]; out.fail = fail;
+  // com falha não guarda: a próxima abertura da aba tenta de novo
+  if (!fail.length) tp._tsfx = out;
+  return out;
+}
+async function teamSeason() {
+  const el = $('#ttc'), tp = TP, me = String(tp.fm.ref.id), tname = (TEAMS[tp.id] || {}).name || tp.fm.ref.name || '';
+  if (!tp._tsfx) el.innerHTML = `<div class="card"><div class="empty" id="tsLoad">Juntando os jogos da temporada em todas as competições…</div></div>`;
+  const all = await teamSeasonFixtures(tp, (a, b) => { const o = $('#tsLoad'); if (o) o.textContent = `Juntando os jogos da temporada em todas as competições… ${a} de ${b}`; });
+  if (TP !== tp || teamView.tab !== 'temp') return;
+  const games = all.filter(f => f.done && f.fm && f.r).sort((a, b) => a.date - b.date);
+  if (!games.length) { el.innerHTML = `<div class="card"><div class="empty">Nenhum jogo encerrado nesta temporada ainda.</div></div>`; return; }
+  const todo = games.filter(f => TS_MEM[f.fm.id] === undefined);
+  if (todo.length) {
+    el.innerHTML = `<div class="card"><div class="empty" id="tsLoad">Lendo as estatísticas das partidas no FotMob… 0 de ${games.length}</div></div>`;
+    let n = games.length - todo.length;
+    await pool(todo, 5, async f => { try { await tmMatchStats(f.fm.id); } catch (e) { TS_MEM[f.fm.id] = null; } const o = $('#tsLoad'); if (o) o.textContent = `Lendo as estatísticas das partidas no FotMob… ${++n} de ${games.length}`; });
+    if (TP !== tp || teamView.tab !== 'temp') return;
+  }
+  const rows = games.map((f, i) => {
+    const home = String(f.h.id) === me, sc = String(f.sc).split('-').map(x => parseInt(x)), g = home ? [sc[0], sc[1]] : [sc[1], sc[0]];
+    return {f, i, home, g, opp: home ? f.a : f.h, s: TS_MEM[f.fm.id] || null, m: home ? 0 : 1, o: home ? 1 : 0};
+  });
+  teamView.ti = teamView.ti || 'xgd'; teamView.tm = teamView.tm || 'all'; if (teamView.tt == null) teamView.tt = true;
+  const draw = () => {
+    const ind = TS_IND.find(x => x.k === teamView.ti) || TS_IND[0];
+    const comps = [...new Set(rows.map(r => r.f.comp))];
+    if (teamView.tc && !comps.includes(teamView.tc)) teamView.tc = '';
+    const sel = rows.filter(r => (!teamView.tc || r.f.comp === teamView.tc) && (teamView.tm === 'all' || (teamView.tm === 'casa') === r.home));
+    const pts = sel.map(r => ({...r, v: (ind.nost || r.s) ? ind.f(r.s || {}, r.m, r.o, r.g) : null})).filter(r => r.v != null && !isNaN(r.v));
+    const miss = sel.length - pts.length;
+    const fmt = x => x == null ? '–' : (ind.sg && x > 0 ? '+' : '') + num(x, ind.dec) + (ind.u || '');
+    const fmtA = x => x == null ? '–' : (ind.sg && x > 0 ? '+' : '') + num(x, ind.dec ? ind.dec : 1) + (ind.u || '');
+    const avg = a => a.length ? a.reduce((s, r) => s + r.v, 0) / a.length : null;
+    const mean = avg(pts), last5 = avg(pts.slice(-5));
+    const better = (a, b) => ind.low ? a < b : a > b;
+    const best = pts.reduce((b, r) => !b || better(r.v, b.v) ? r : b, null), worst = pts.reduce((b, r) => !b || better(b.v, r.v) ? r : b, null);
+    const dd = d => `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
+    const up = last5 != null && mean != null && Math.abs(last5 - mean) > 1e-9 ? better(last5, mean) : null;
+    const compOpts = comps.map(c => `<option value="${esc(c)}" ${teamView.tc === c ? 'selected' : ''}>${esc(c)} (${rows.filter(r => r.f.comp === c).length})</option>`).join('');
+    const RES = {W: 'Vitória', D: 'Empate', L: 'Derrota'}, COL = {W: '#3ecf8e', D: '#8a93a6', L: '#f0644f'};
+    const rec = a => ({W: a.filter(r => r.f.r === 'W').length, D: a.filter(r => r.f.r === 'D').length, L: a.filter(r => r.f.r === 'L').length});
+    const recS = x => `${x.W}V ${x.D}E ${x.L}D`, aprov = x => { const n = x.W + x.D + x.L; return n ? Math.round((3 * x.W + x.D) / (3 * n) * 100) : 0; };
+    const good = v => ind.sg ? v > 0 : mean != null && better(v, mean);
+    let h = `<div class="card tsc"><div class="tsbar">
+        <label class="tssel"><span>Indicador</span><select id="tsInd">${TS_IND.map(x => `<option value="${x.k}" ${x.k === ind.k ? 'selected' : ''}>${esc(x.l)}</option>`).join('')}</select></label>
+        <label class="tssel"><span>Competição</span><select id="tsComp"><option value="">Todas as competições (${rows.length})</option>${compOpts}</select></label>
+        <div class="seg">${[['all', 'Todos'], ['casa', 'Casa'], ['fora', 'Fora']].map(([k, l]) => `<button class="${teamView.tm === k ? 'on' : ''}" data-tsm="${k}">${l}</button>`).join('')}</div>
+        <button class="tstog ${teamView.tt ? 'on' : ''}" id="tsTr"><i></i>Tendência</button></div>
+      ${all.fail && all.fail.length ? `<div class="tswarn">⚠ O FotMob não respondeu para: <b>${all.fail.map(esc).join(', ')}</b> — os jogos dessa(s) competição(ões) podem estar faltando. <button class="chip" id="tsRetry">Tentar de novo</button></div>` : ''}
+      <div class="tshead"><div><h3>${esc(ind.l)} <span>· ${esc(teamView.tc || 'Todas as competições')}${teamView.tm !== 'all' ? ' · ' + (teamView.tm === 'casa' ? 'em casa' : 'fora') : ''}</span></h3><p>${esc(ind.d.replace('{t}', tname))}</p></div></div>
+      <div class="tskpi">
+        <div><small>Média da temporada</small><b>${fmtA(mean)}</b><em>${pts.length} jogos</em></div>
+        <div><small>Últimos 5 jogos</small><b class="${up == null ? '' : up ? 'up' : 'dn'}">${fmtA(last5)}</b><em class="${up == null ? '' : up ? 'up' : 'dn'}">${up == null ? '&nbsp;' : up ? '▲ acima da média' : '▼ abaixo da média'}</em></div>
+        <div><small>Melhor jogo</small><b>${best ? fmt(best.v) : '–'}</b><em>${best ? `x ${esc(best.opp.name)} · ${dd(best.f.date)}` : ''}</em></div>
+        <div><small>Pior jogo</small><b>${worst ? fmt(worst.v) : '–'}</b><em>${worst ? `x ${esc(worst.opp.name)} · ${dd(worst.f.date)}` : ''}</em></div></div>
+      <div class="tslg"><span><i class="W"></i>Vitória</span><span><i class="D"></i>Empate</span><span><i class="L"></i>Derrota</span>${teamView.tt ? '<span><i class="ln"></i>Média dos últimos 5 jogos</span>' : ''}<span><i class="da"></i>Média da temporada: ${fmtA(mean)}</span></div>`;
+    if (!pts.length) h += `<div class="empty">Sem esse dado nos jogos escolhidos (o FotMob não publica ${esc(lcf(ind.l))} dessas partidas).</div>`;
+    else {
+      // largura real do painel (o texto não fica esticado nem espremido)
+      const W = Math.max(560, Math.round((el.clientWidth || 900) - 40)), n = pts.length;
+      // marcadores automáticos: título, vice e eliminação (último jogo marcado de cada competição)
+      const marks = []; const seen = new Set();
+      // (o jogo do marcador pode não ter esse dado — Copa do Brasil sem xG, p. ex. —: entra pela data, entre as barras)
+      sel.slice().reverse().forEach(r => { if (r.f.mark && !seen.has(r.f.comp)) { seen.add(r.f.comp); marks.push(r); } });
+      const mx_ = r => { let i = pts.findIndex(q => q.f.date >= r.f.date); if (i < 0) i = pts.length - 1 + .45; else if (pts[i].f !== r.f) i -= .5; return Math.max(-.45, i); };
+      const MK = {champ: ['Campeão ·', '#ffd166'], vice: ['Vice ·', '#9fb4ff'], out: ['Eliminado ·', '#c49bff']};
+      const H = 340 + (marks.length ? 34 : 0), L = 44, R = 14, T = 16 + (marks.length ? 34 : 0), B = 30, pw = W - L - R, ph = H - T - B;
+      let lo = Math.min(0, ...pts.map(r => r.v)), hi = Math.max(0, ...pts.map(r => r.v));
+      if (ind.u === '%' && !ind.sg) { lo = Math.max(0, Math.floor((Math.min(...pts.map(r => r.v)) - 5) / 10) * 10); hi = Math.min(100, Math.ceil((hi + 3) / 10) * 10); }
+      if (hi === lo) hi = lo + 1;
+      const pad = (hi - lo) * .1; if (lo < 0) lo -= pad; hi += pad;
+      const step = (() => { const raw = (hi - lo) / 5, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p; })();
+      const Y = v => T + ph - (v - lo) / (hi - lo) * ph, X = i => L + (i + .5) * pw / n, bw = Math.max(3, Math.min(18, pw / n * .66));
+      const base = ind.u === '%' && !ind.sg ? lo : 0;
+      let s = `<defs>${Object.entries(COL).map(([k, c]) => `<linearGradient id="tsg${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity="1"/><stop offset="1" stop-color="${c}" stop-opacity=".45"/></linearGradient><linearGradient id="tsg${k}n" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${c}" stop-opacity="1"/><stop offset="1" stop-color="${c}" stop-opacity=".45"/></linearGradient>`).join('')}
+        <linearGradient id="tsArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <filter id="tsGlow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+      // faixas alternadas por mês + rótulo do mês
+      const months = []; pts.forEach((r, i) => { const k = r.f.date.getFullYear() * 12 + r.f.date.getMonth(); if (!months.length || months[months.length - 1].k !== k) months.push({k, i0: i, i1: i, d: r.f.date}); else months[months.length - 1].i1 = i; });
+      const y0yr = pts[0].f.date.getFullYear();
+      months.forEach((m, j) => {
+        const x0 = L + m.i0 * pw / n, x1 = L + (m.i1 + 1) * pw / n;
+        if (j % 2 === 0) s += `<rect x="${x0.toFixed(1)}" y="${T}" width="${(x1 - x0).toFixed(1)}" height="${ph}" fill="rgba(255,255,255,.025)"/>`;
+        s += `<text x="${((x0 + x1) / 2).toFixed(1)}" y="${H - 9}" class="tsax" text-anchor="middle">${MES[m.d.getMonth()]}${m.d.getFullYear() !== y0yr ? ' ' + String(m.d.getFullYear()).slice(2) : ''}</text>`;
+      });
+      for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) s += `<line x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" stroke="rgba(255,255,255,${Math.abs(v - base) < 1e-9 ? .3 : .06})"/><text x="${L - 8}" y="${(Y(v) + 3.5).toFixed(1)}" text-anchor="end" class="tsax">${(ind.sg && v > 1e-9 ? '+' : '') + num(+v.toFixed(2), step % 1 ? (step < .1 ? 2 : 1) : 0)}</text>`;
+      // marcadores
+      marks.forEach((r, j) => {
+        const [lab, c] = MK[r.f.mark], x = X(mx_(r)), ly = 14 + (j % 2) * 17;
+        s += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${ly + 4}" y2="${T + ph}" stroke="${c}" stroke-opacity=".7" stroke-dasharray="3 3"/><circle cx="${x.toFixed(1)}" cy="${ly}" r="4.5" fill="${c}"/>
+          <text x="${(x + (x > W - 160 ? -8 : 8)).toFixed(1)}" y="${ly + 4}" class="tsmk" text-anchor="${x > W - 160 ? 'end' : 'start'}" fill="${c}">${esc(lab)} ${esc(r.f.comp)}</text>`;
+      });
+      // barras (zero vira tracinho para o jogo não sumir)
+      pts.forEach((r, i) => { const yb = Y(base), y1 = Y(r.v), z = Math.abs(y1 - yb) < 4, neg = r.v < base; s += `<rect x="${(X(i) - bw / 2).toFixed(1)}" y="${(z ? yb - 2 : Math.min(yb, y1)).toFixed(1)}" width="${bw.toFixed(1)}" height="${(z ? 4 : Math.abs(y1 - yb)).toFixed(1)}" rx="${Math.min(3, bw / 3).toFixed(1)}" fill="url(#tsg${r.f.r}${neg ? 'n' : ''})" opacity="${teamView.tt ? .62 : .92}" class="tsb" data-tsb="${i}"/>`; });
+      // rótulos do melhor e do pior jogo
+      [[best, 'melhor'], [worst, 'pior']].forEach(([r]) => { if (!r || n < 3) return; const i = pts.indexOf(r), yv = Y(r.v), above = r.v >= base; s += `<text x="${X(i).toFixed(1)}" y="${(above ? yv - 6 : yv + 13).toFixed(1)}" text-anchor="middle" class="tsbl">${fmt(r.v)}</text>`; });
+      if (mean != null) s += `<line x1="${L}" x2="${W - R}" y1="${Y(mean).toFixed(1)}" y2="${Y(mean).toFixed(1)}" stroke="rgba(255,255,255,.5)" stroke-dasharray="5 5"/><text x="${W - R - 4}" y="${(Y(mean) - 5).toFixed(1)}" text-anchor="end" class="tsax" style="fill:rgba(255,255,255,.6)">média ${fmtA(mean)}</text>`;
+      if (teamView.tt && n > 1) {
+        const roll = pts.map((r, i) => { const w = pts.slice(Math.max(0, i - 4), i + 1); return w.reduce((a, x) => a + x.v, 0) / w.length; });
+        // curva suave (Catmull-Rom → Bézier) com área clara até a linha de base
+        const P = roll.map((v, i) => [X(i), Y(v)]);
+        let d = `M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;
+        for (let i = 0; i < P.length - 1; i++) { const p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(P.length - 1, i + 2)]; d += ` C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`; }
+        s += `<path d="${d} L${P[P.length - 1][0].toFixed(1)},${(T + ph).toFixed(1)} L${P[0][0].toFixed(1)},${(T + ph).toFixed(1)} Z" fill="url(#tsArea)"/><path d="${d}" fill="none" stroke="#fff" stroke-width="2.4" filter="url(#tsGlow)"/>`;
+        s += `<circle cx="${P[P.length - 1][0].toFixed(1)}" cy="${P[P.length - 1][1].toFixed(1)}" r="4" fill="#fff"/>`;
+      }
+      s += `<line id="tsGuide" x1="0" x2="0" y1="${T}" y2="${T + ph}" stroke="rgba(255,255,255,.35)" visibility="hidden"/>`;
+      pts.forEach((r, i) => s += `<rect x="${(X(i) - pw / n / 2).toFixed(1)}" y="${T}" width="${(pw / n).toFixed(1)}" height="${ph}" fill="transparent" data-tsi="${i}" data-x="${X(i).toFixed(1)}" ${fxAttr(r.f)} style="cursor:pointer"/>`);
+      h += `<div class="tschart"><svg viewBox="0 0 ${W} ${H}" width="100%" style="height:auto">${s}</svg><div class="tstip" id="tsTip" hidden></div></div>`;
+      // sequência de resultados (todos os jogos do filtro, mesmo os sem esse dado)
+      h += `<div class="tsseq"><small>Sequência de resultados · ${sel.length} jogos</small><div>${sel.map(r => `<i class="${r.f.r}" ${fxAttr(r.f)} title="${dd(r.f.date)} · ${esc(r.f.h.name)} ${esc(r.f.sc)} ${esc(r.f.a.name)} · ${esc(r.f.comp)}"></i>`).join('')}</div></div>`;
+      if (miss) h += `<div class="hint">${miss} jogo(s) fora do gráfico: o FotMob não publica esse dado nessas partidas (estaduais, Copa do Brasil e Sul-Americana costumam vir sem xG).</div>`;
+      el._pts = pts; el._fmt = fmt; el._ind = ind;
+    }
+    h += '</div>';
+    // ---- painéis de informação ----
+    if (sel.length) {
+      const R0 = rec(sel), gf = sel.reduce((a, r) => a + r.g[0], 0), ga = sel.reduce((a, r) => a + r.g[1], 0);
+      const xr = sel.filter(r => r.s && tsv(r.s.expected_goals, r.m) != null), xg = xr.reduce((a, r) => a + tsv(r.s.expected_goals, r.m), 0), xga = xr.reduce((a, r) => a + tsv(r.s.expected_goals, r.o), 0);
+      const xgf = xr.reduce((a, r) => a + r.g[0], 0), xgc = xr.reduce((a, r) => a + r.g[1], 0);
+      const sgn = (x, d = 1) => (x > 0 ? '+' : '') + num(x, d);
+      const bar = (w, c) => `<span class="tsbr"><i style="width:${Math.max(2, Math.min(100, w)).toFixed(0)}%;background:${c}"></i></span>`;
+      let info = `<div class="tsinfo">`;
+      // resumo
+      info += `<div class="card"><div class="card-h"><b>Resumo</b><span class="r">${esc(teamView.tc || 'todas as competições')}</span></div><div class="card-b tsres">
+        <div class="tswdl">${['W', 'D', 'L'].map(k => `<div class="${k}"><b>${R0[k]}</b><small>${RES[k] === 'Vitória' ? 'vitórias' : RES[k] === 'Empate' ? 'empates' : 'derrotas'}</small></div>`).join('')}</div>
+        <div class="tsbarw"><i class="W" style="flex:${R0.W || .001}"></i><i class="D" style="flex:${R0.D || .001}"></i><i class="L" style="flex:${R0.L || .001}"></i></div>
+        <div class="tsln"><span>Aproveitamento</span><b>${aprov(R0)}%</b></div>
+        <div class="tsln"><span>Gols marcados / sofridos</span><b>${gf} / ${ga} <em class="${gf - ga >= 0 ? 'up' : 'dn'}">(${sgn(gf - ga, 0)})</em></b></div>
+        <div class="tsln"><span>Média de gols por jogo</span><b>${num(gf / sel.length, 2)} pró · ${num(ga / sel.length, 2)} contra</b></div>
+        ${xr.length ? `<div class="tsln"><span>xG criado / cedido <small>(${xr.length} jogos com xG)</small></span><b>${num(xg, 1)} / ${num(xga, 1)}</b></div>
+        <div class="tsln"><span>Finalização (gols − xG)</span><b class="${xgf - xg >= 0 ? 'up' : 'dn'}">${sgn(xgf - xg)}</b></div>
+        <div class="tsln"><span>Defesa (xG cedido − gols sofridos)</span><b class="${xga - xgc >= 0 ? 'up' : 'dn'}">${sgn(xga - xgc)}</b></div>` : ''}
+      </div></div>`;
+      // casa x fora
+      const side = hm => { const a = sel.filter(r => r.home === hm), p = pts.filter(r => r.home === hm), x = rec(a); return {n: a.length, x, m: avg(p), gf: a.reduce((s, r) => s + r.g[0], 0), ga: a.reduce((s, r) => s + r.g[1], 0)}; };
+      const Hm = side(true), Aw = side(false);
+      info += `<div class="card"><div class="card-h"><b>Casa × Fora</b></div><div class="card-b tsha">
+        ${[['Em casa', Hm, '🏟'], ['Fora', Aw, '✈']].map(([l, o, ic]) => `<div class="tshac"><div class="tshat">${ic} ${l}<small>${o.n} jogos</small></div>
+          <div class="tsbarw sm"><i class="W" style="flex:${o.x.W || .001}"></i><i class="D" style="flex:${o.x.D || .001}"></i><i class="L" style="flex:${o.x.L || .001}"></i></div>
+          <div class="tsln"><span>${recS(o.x)}</span><b>${aprov(o.x)}%</b></div><div class="tsln"><span>Gols</span><b>${o.gf} : ${o.ga}</b></div>
+          <div class="tsln"><span>${esc(ind.l)}</span><b class="${o.m == null ? '' : good(o.m) ? 'up' : 'dn'}">${fmtA(o.m)}</b></div></div>`).join('')}
+      </div></div>`;
+      // por competição
+      const cs = [...new Set(rows.filter(r => teamView.tm === 'all' || (teamView.tm === 'casa') === r.home).map(r => r.f.comp))].map(c => {
+        const a = rows.filter(r => r.f.comp === c && (teamView.tm === 'all' || (teamView.tm === 'casa') === r.home)), p = a.map(r => (ind.nost || r.s) ? ind.f(r.s || {}, r.m, r.o, r.g) : null).filter(v => v != null && !isNaN(v));
+        return {c, lid: a[0].f.lid, n: a.length, x: rec(a), m: p.length ? p.reduce((s, v) => s + v, 0) / p.length : null, mk: (a.find(r => r.f.mark === 'champ') || a.find(r => r.f.mark === 'vice') || a.find(r => r.f.mark === 'out') || {f: {}}).f.mark};
+      }).sort((a, b) => b.n - a.n);
+      const mx = Math.max(...cs.map(c => Math.abs(c.m || 0)), 1e-9);
+      info += `<div class="card"><div class="card-h"><b>Por competição</b><span class="r">${esc(ind.l)}</span></div><div class="card-b">
+        ${cs.map(c => `<div class="tscp ${teamView.tc === c.c ? 'on' : ''}" data-tsc="${esc(c.c)}"><div class="tscpn">${c.lid ? `<img src="${fmLeagueLogo(c.lid)}" alt="" onerror="this.remove()">` : ''}<span>${esc(c.c)}</span>${c.mk ? `<em class="mk ${c.mk}">${{champ: '🏆 campeão', vice: 'vice', out: 'eliminado'}[c.mk]}</em>` : ''}</div>
+          <small>${c.n} j · ${recS(c.x)} · ${aprov(c.x)}%</small><div class="tscpv">${c.m == null ? '<span class="tsna">sem dado</span>' : bar(Math.abs(c.m) / mx * 100, good(c.m) ? '#3ecf8e' : '#f0644f') + `<b>${fmtA(c.m)}</b>`}</div></div>`).join('')}
+      </div></div>`;
+      // mês a mês
+      const mm = []; pts.forEach(r => { const k = r.f.date.getFullYear() * 12 + r.f.date.getMonth(); let o = mm.find(x => x.k === k); if (!o) mm.push(o = {k, d: r.f.date, v: [], rs: []}); o.v.push(r.v); o.rs.push(r.f.r); });
+      if (mm.length) {
+        const mmx = Math.max(...mm.map(o => Math.abs(o.v.reduce((a, b) => a + b, 0) / o.v.length)), 1e-9);
+        info += `<div class="card"><div class="card-h"><b>Mês a mês</b><span class="r">média de ${esc(lcf(ind.l))}</span></div><div class="card-b tsmm">
+          ${mm.map(o => { const m = o.v.reduce((a, b) => a + b, 0) / o.v.length; return `<div><span>${MES[o.d.getMonth()]}</span>${bar(Math.abs(m) / mmx * 100, good(m) ? '#3ecf8e' : '#f0644f')}<b>${fmtA(m)}</b><small>${o.rs.map(x => `<i class="${x}"></i>`).join('')}</small></div>`; }).join('')}
+        </div></div>`;
+      }
+      // destaques (frases automáticas)
+      const ins = [];
+      const streak = (ok) => { let b = 0, c = 0, bi = -1; sel.forEach((r, i) => { if (ok(r)) { c++; if (c > b) { b = c; bi = i; } } else c = 0; }); return {b, end: bi >= 0 ? sel[bi] : null, start: bi >= 0 ? sel[bi - b + 1] : null}; };
+      const ub = streak(r => r.f.r !== 'L'), wn = streak(r => r.f.r === 'W'), wl = streak(r => r.f.r !== 'W');
+      if (wn.b >= 2) ins.push(`Maior sequência de vitórias: <b>${wn.b} jogos</b> (${dd(wn.start.f.date)} a ${dd(wn.end.f.date)}).`);
+      if (ub.b >= 3) ins.push(`Maior invencibilidade: <b>${ub.b} jogos</b> sem perder (${dd(ub.start.f.date)} a ${dd(ub.end.f.date)}).`);
+      if (wl.b >= 4) ins.push(`Maior jejum de vitórias: <b>${wl.b} jogos</b> (${dd(wl.start.f.date)} a ${dd(wl.end.f.date)}).`);
+      const l10 = rec(sel.slice(-10)); if (sel.length >= 10) ins.push(`Últimos 10 jogos: <b>${recS(l10)}</b> (${aprov(l10)}% de aproveitamento, contra ${aprov(R0)}% na temporada).`);
+      if (mm.length >= 3) { const av = mm.map(o => ({o, m: o.v.reduce((a, b) => a + b, 0) / o.v.length})).filter(x => x.o.v.length >= 2); if (av.length >= 2) { const bm = av.reduce((a, b) => better(b.m, a.m) ? b : a), wm = av.reduce((a, b) => better(a.m, b.m) ? b : a); ins.push(`Melhor mês em ${esc(lcf(ind.l))}: <b>${MES[bm.o.d.getMonth()]}</b> (${fmtA(bm.m)}); pior: <b>${MES[wm.o.d.getMonth()]}</b> (${fmtA(wm.m)}).`); } }
+      if (ind.sg && pts.length >= 5) { const pos = pts.filter(r => r.v > 0).length; ins.push(`${ind.l} positivo em <b>${pos} de ${pts.length}</b> jogos (${Math.round(pos / pts.length * 100)}%).`); }
+      if (ind.sg && pts.length >= 5) { const wd = pts.filter(r => r.v > 0 && r.f.r === 'L').length, lk = pts.filter(r => r.v < 0 && r.f.r === 'W').length; if (wd || lk) ins.push(`Jogos em que o resultado contrariou o ${esc(lcf(ind.l))}: <b>${wd}</b> derrota(s) com saldo positivo e <b>${lk}</b> vitória(s) com saldo negativo.`); }
+      if (xr.length >= 5) { const d = xgf - xg; ins.push(Math.abs(d) < 2 ? `Marcou <b>${xgf}</b> gols para <b>${num(xg, 1)}</b> de xG: finalização dentro do esperado.` : d > 0 ? `Marcou <b>${xgf}</b> gols para <b>${num(xg, 1)}</b> de xG: <b>${num(d, 1)} gols acima do esperado</b> (finalização eficiente ou fase boa).` : `Marcou <b>${xgf}</b> gols para <b>${num(xg, 1)}</b> de xG: <b>${num(-d, 1)} gols abaixo do esperado</b> (desperdiçou chances).`); }
+      if (Hm.m != null && Aw.m != null && Hm.n >= 3 && Aw.n >= 3) ins.push(`${esc(ind.l)}: <b>${fmtA(Hm.m)}</b> em casa e <b>${fmtA(Aw.m)}</b> fora.`);
+      if (ins.length) info += `<div class="card tsins"><div class="card-h"><b>Destaques</b><span class="r">gerado a partir dos jogos</span></div><div class="card-b"><ul>${ins.map(x => `<li>${x}</li>`).join('')}</ul></div></div>`;
+      h += info + '</div>';
+    }
+    el.innerHTML = h;
+    $('#tsInd').onchange = e => { teamView.ti = e.target.value; draw(); };
+    $('#tsComp').onchange = e => { teamView.tc = e.target.value; draw(); };
+    el.querySelectorAll('[data-tsm]').forEach(b => b.onclick = () => { teamView.tm = b.dataset.tsm; draw(); });
+    $('#tsTr').onclick = () => { teamView.tt = !teamView.tt; draw(); };
+    el.querySelectorAll('[data-tsc]').forEach(b => b.onclick = () => { teamView.tc = teamView.tc === b.dataset.tsc ? '' : b.dataset.tsc; draw(); });
+    const rt = $('#tsRetry'); if (rt) rt.onclick = () => { delete tp._tsfx; teamSeason(); };
+    const ch = el.querySelector('.tschart'), tip = $('#tsTip'), guide = el.querySelector('#tsGuide');
+    if (ch) {
+      ch.onmousemove = e => {
+        const hit = e.target.closest('[data-tsi]'); el.querySelectorAll('.tsb.hv').forEach(b => b.classList.remove('hv'));
+        if (!hit) { tip.hidden = true; if (guide) guide.setAttribute('visibility', 'hidden'); return; }
+        const i = +hit.dataset.tsi, r = el._pts[i], f = r.f, rb = ch.getBoundingClientRect();
+        if (guide) { guide.setAttribute('x1', hit.dataset.x); guide.setAttribute('x2', hit.dataset.x); guide.setAttribute('visibility', 'visible'); }
+        const bar = el.querySelector(`[data-tsb="${i}"]`); if (bar) bar.classList.add('hv');
+        const opp = r.opp;
+        tip.innerHTML = `<div class="tstt"><img src="${esc(opp.logo)}" alt="" onerror="this.remove()"><div><b>${esc(f.h.name)} × ${esc(f.a.name)}</b><small>${f.date.getDate()} ${MES[f.date.getMonth()]} ${f.date.getFullYear()} · ${esc(f.comp)} · ${r.home ? 'casa' : 'fora'} · jogo ${r.i + 1}</small></div></div>
+          <div class="tsr"><span class="tssc">${esc(f.sc.replace(' - ', ' × '))}</span><em class="tsbadge ${f.r}">${{W: 'Vitória', D: 'Empate', L: 'Derrota'}[f.r]}</em></div><div class="tsr"><span>${esc(el._ind.l)}</span><b>${el._fmt(r.v)}</b></div>
+          ${r.s && el._ind.k !== 'xg' && tsv(r.s.expected_goals, r.m) != null ? `<div class="tsr dim"><span>xG</span><b>${num(tsv(r.s.expected_goals, r.m), 2)} × ${num(tsv(r.s.expected_goals, r.o), 2)}</b></div>` : ''}
+          ${r.s && tsv(r.s.BallPossesion, r.m) != null && el._ind.k !== 'poss' ? `<div class="tsr dim"><span>Posse</span><b>${tsv(r.s.BallPossesion, r.m)}%</b></div>` : ''}
+          ${f.mark ? `<div class="tsr mk"><span>${{champ: '🏆 Campeão', vice: 'Vice-campeão', out: 'Eliminado'}[f.mark]} · ${esc(f.comp)}</span></div>` : ''}`;
+        tip.hidden = false;
+        const x = e.clientX - rb.left, y = e.clientY - rb.top, tw = tip.offsetWidth;
+        tip.style.left = Math.max(0, Math.min(rb.width - tw, x + 14 + tw > rb.width ? x - tw - 14 : x + 14)) + 'px'; tip.style.top = Math.max(0, y - 40) + 'px';
+      };
+      ch.onmouseleave = () => { tip.hidden = true; if (guide) guide.setAttribute('visibility', 'hidden'); el.querySelectorAll('.tsb.hv').forEach(b => b.classList.remove('hv')); };
+    }
+  };
+  draw();
 }
 async function teamPerfil() {
-  const el = $('#ttc'), tp = TP, fid = FOTMOB[LD.code];
-  if (!fid || !TP.fm) { el.innerHTML = `<div class="card"><div class="empty">O perfil do time usa as estatísticas do FotMob, que não cobre esta competição.</div></div>`; return; }
+  const el = $('#ttc'), tp = TP, lfid = FOTMOB[LD.code];
+  if (!lfid || !TP.fm) { el.innerHTML = `<div class="card"><div class="empty">O perfil do time usa as estatísticas do FotMob, que não cobre esta competição.</div></div>`; return; }
+  // competição (liga ou copas/mata-mata que o time joga na temporada) e temporada (atual e anteriores)
+  const comps = [[String(lfid), LEAGUES[LD.code].name]];
+  ((TP.fm.T && TP.fm.T.fixtures && TP.fm.T.fixtures.allFixtures && TP.fm.T.fixtures.allFixtures.fixtures) || []).forEach(f => {
+    const t = f.tournament, id = t && String(t.leagueId);
+    if (id && !/friendl|amist/i.test(t.name || '') && !comps.some(c => c[0] === id)) comps.push([id, t.name]);
+  });
+  // copas nacionais do mesmo país (a lista de jogos do FotMob às vezes não traz a Copa do Brasil, p. ex.)
+  const ctry = LD.code.split('.')[0];
+  Object.entries(FOTMOB).forEach(([c, f]) => { if (c !== LD.code && c.split('.')[0] === ctry && isCup(c) && !comps.some(x => x[0] === String(f))) comps.push([String(f), LEAGUES[c] ? LEAGUES[c].name : c]); });
+  const fid = comps.some(c => c[0] === String(teamView.pc)) ? String(teamView.pc) : String(lfid), cup = fid !== String(lfid);
+  const compName = comps.find(c => c[0] === fid)[1];
   el.innerHTML = `<div class="sk" style="height:520px"></div>`;
-  let TD; try { TD = await teamData(fid); } catch (e) { if (TP === tp) el.innerHTML = `<div class="card"><div class="empty">Não foi possível carregar o FotMob (${esc(e.message)}).</div></div>`; return; }
+  let s0 = null; try { s0 = await fmSeason(fid); } catch (e) {}
   if (TP !== tp || teamView.tab !== 'perfil') return;
+  const seasons = s0 ? (s0.seasons || []).slice(0, 8) : [];
+  const sid = seasons.some(x => String(x.sid) === String(teamView.ps)) ? String(teamView.ps) : s0 && String(s0.sid);
+  const barH = sel => `<div class="ctl tpbar"><div class="scf"><span class="k">Competição</span><select class="rxsel" id="tpComp">${comps.map(([id, n]) => `<option value="${id}" ${id === fid ? 'selected' : ''}>${esc(n)}${id === String(lfid) ? '' : ' (copa)'}</option>`).join('')}</select></div>${seasons.length ? `<div class="scf"><span class="k">Temporada</span><select class="rxsel" id="tpSea">${seasons.map(x => `<option value="${x.sid}" ${String(x.sid) === sel ? 'selected' : ''}>${esc(x.name)}${String(x.sid) === String(s0.sid) ? ' (atual)' : ''}</option>`).join('')}</select></div>` : ''}</div>`;
+  const bindBar = () => {
+    const c = $('#tpComp'); if (c) c.onchange = () => { teamView.pc = c.value; teamView.ps = ''; teamPerfil(); };
+    const s = $('#tpSea'); if (s) s.onchange = () => { teamView.ps = s.value; teamPerfil(); };
+  };
+  const fail = msg => { el.innerHTML = barH(sid) + `<div class="card"><div class="empty">${msg}</div></div>`; bindBar(); };
+  if (!s0) return fail(`O FotMob não tem estatísticas de ${esc(compName)}.`);
+  let TD; try {
+    TD = await teamData(fid, sid);
+    // temporada mais nova ainda sem o time (copa recém-aberta no FotMob): mostra a anterior
+    if (!teamView.ps && seasons[1] && !TD.teams.some(t => t.id === String(TP.fm.ref.id))) {
+      const T2 = await teamData(fid, seasons[1].sid);
+      if (T2.teams.some(t => t.id === String(TP.fm.ref.id))) { TD = T2; }
+    }
+  } catch (e) { if (TP === tp) fail(`Não foi possível carregar o FotMob (${esc(e.message)}).`); return; }
+  if (TP !== tp || teamView.tab !== 'perfil') return;
+  const sidShown = String(TD.sid || sid);
+  if (!TD.teams.length) return fail(`O FotMob não publica estatísticas de times em ${esc(compName)} ${esc(TD.season)}.`);
   const me = TD.teams.find(t => t.id === String(TP.fm.ref.id));
-  if (!me) { el.innerHTML = `<div class="card"><div class="empty">Time não encontrado nas estatísticas do FotMob desta temporada.</div></div>`; return; }
+  if (!me) return fail(`${esc(TP.name || 'O time')} não aparece nas estatísticas de ${esc(compName)} ${esc(TD.season)} (não disputou essa competição nessa temporada, ou jogou pouco).`);
   const n = TD.teams.length;
   const vals = k => TD.teams.map(t => t.m[k]).filter(v => v != null).sort((a, b) => a - b);
   const pct = (k, low) => pctIn(vals(k), me.m[k], low);
@@ -4585,13 +5121,14 @@ async function teamPerfil() {
   };
   const best = RK.map(k => ({k, f: pct(k, def[k][4])})).filter(x => x.f != null).sort((a, b) => b.f - a.f);
   const desc = best.length >= 2 ? `${esc(me.name)} ${best[0].f >= .75 ? 'está entre os melhores' : 'tem seu ponto forte'} da liga em ${esc(lcFirst(def[best[0].k][1]))} (${rank(best[0].k, def[best[0].k][4])}º de ${n}) e em ${esc(lcFirst(def[best[1].k][1]))} (${rank(best[1].k, def[best[1].k][4])}º), mas rende menos em ${esc(lcFirst(def[best[best.length - 1].k][1]))} (${rank(best[best.length - 1].k, def[best[best.length - 1].k][4])}º).` : '';
-  el.innerHTML = `${desc ? `<div class="card"><div class="card-b tdesc">${desc}</div></div>` : ''}
-    <div class="tgrid2"><div class="card"><div class="card-h"><b>Radar</b><span class="r">por jogo · entre os ${n} times da ${esc(LEAGUES[LD.code].name)}</span></div><div class="card-b" style="display:flex;justify-content:center"><svg viewBox="0 0 520 500" class="pie" style="width:100%;max-width:480px">${s}</svg></div></div>
+  el.innerHTML = `${barH(sidShown)}${cup ? `<div class="pfwarn" style="margin:0 0 14px">Mata-mata: ${esc(me.name)} fez ${me.mp} jogos em ${esc(compName)} ${esc(TD.season)}. Cada time tem poucos jogos (e quem cai cedo joga menos, contra rivais diferentes), então as posições mudam muito com um jogo só.</div>` : ''}${desc ? `<div class="card"><div class="card-b tdesc">${desc.replace(/da liga/g, cup ? 'da competição' : 'da liga')}</div></div>` : ''}
+    <div class="tgrid2"><div class="card"><div class="card-h"><b>Radar</b><span class="r">por jogo · entre os ${n} times de ${esc(compName)} ${esc(TD.season)}</span></div><div class="card-b" style="display:flex;justify-content:center"><svg viewBox="0 0 520 500" class="pie" style="width:100%;max-width:480px">${s}</svg></div></div>
       <div class="card"><div class="card-h"><b>Estilo de jogo</b></div><div class="card-b">${sty.map(x => `<div class="sty"><div class="lr"><span class="${x.p < .5 ? 'on' : ''}">${x.a}</span><span class="${x.p >= .5 ? 'on' : ''}">${x.b}</span></div><div class="trk"><i style="left:${(x.p * 100).toFixed(1)}%;background:${tc}"></i></div><small>${x.f}</small></div>`).join('')}
         ${meter.map(x => `<div class="sty"><div class="lr"><span class="on">${esc(def[x.k][1])}</span><span class="on">${fm(x.k, x.v)} <em>P${Math.round(x.f * 100)}</em></span></div><div class="trk"><i style="left:${(x.f * 100).toFixed(1)}%;background:${tc}"></i></div></div>`).join('')}</div></div></div>
     <div class="card"><div class="card-h"><b>Indicadores</b><span class="r">● cada ponto é um dos ${n} times · à direita = melhor</span></div>${groups.map(([g, ks]) => { const rr = ks.map(ind).join(''); return rr ? `<div class="indc">${g}</div>${rr}` : ''; }).join('')}</div>
     ${tmCompare(TD, me)}
     <div class="hint">Fonte: listas de times do FotMob, temporada ${esc(TD.season)}. Os valores por jogo dividem o total pelo número de partidas. O estilo de jogo mostra onde o time fica entre os da liga em cada razão (ao meio = na média).</div>`;
+  bindBar();
   el.querySelectorAll('[data-tmc]').forEach(r => r.onclick = () => { teamView.cmp = r.dataset.tmc; teamPerfil(); });
   const tc2 = $('#tmCmp'); if (tc2) tc2.onchange = () => { teamView.cmp = tc2.value; teamPerfil(); };
 }
@@ -4935,22 +5472,35 @@ function scRankIn(D, p, st, p90) {
 // "(3º)", "(=1º)" se empatado; nada se o empate é grande (ex.: 25 jogadores com 0 erros)
 const scRkTxt = rk => !rk || rk.tie >= rk.n * .3 ? '' : ` (${rk.tie ? '=' : ''}${rk.r}º)`;
 // radar "mancha": curva fechada suave passando pelos percentis
+// radar do perfil: pontos ligados por retas (a curva suavizada fazia "pétalas" difíceis de ler), percentil escrito
+// em cada eixo com a cor do vermelho ao verde, fundo por área (ataque/criação/defesa) e anel tracejado = mediana (P50)
+const RAD_AREA = {ata: ['Ataque', '#ff8a5c'], cri: ['Criação', '#5aa9ff'], def: ['Defesa', '#b38cff'], ger: ['Geral', '#9aa6bd'], gol: ['Goleiro', '#ffd166']};
 function scBlob(items) {
-  const n = items.length, R = 150, cx = 0, cy = 0;
-  const at = (i, f) => { const a = (-90 + i * 360 / n) * Math.PI / 180; return [cx + Math.cos(a) * R * f, cy + Math.sin(a) * R * f]; };
-  const P = items.map((x, i) => at(i, Math.max(.05, x.f == null ? 0 : x.f)));
-  let d = `M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;
-  for (let i = 0; i < n; i++) {
-    const p0 = P[(i - 1 + n) % n], p1 = P[i], p2 = P[(i + 1) % n], p3 = P[(i + 2) % n];
-    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
-    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
-  }
-  let s = `<defs><radialGradient id="pfBg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5cf7a6" stop-opacity=".9"/><stop offset="1" stop-color="#14b98a" stop-opacity=".75"/></radialGradient></defs>`;
-  [.2, .4, .6, .8, 1].forEach(f => { s += `<circle cx="0" cy="0" r="${R * f}" fill="none" stroke="rgba(255,255,255,${f === 1 ? .16 : .08})"/>`; if (f < 1) s += `<text x="4" y="${-R * f + 4}" class="rv">${f * 100}</text>`; });
-  items.forEach((x, i) => { const [lx, ly] = at(i, 1.17); s += `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${lx < -12 ? 'end' : lx > 12 ? 'start' : 'middle'}" class="rl ${x.f == null ? 'na' : ''}">${esc(x.l.toUpperCase())}</text>`; });
-  s += `<path d="${d} Z" fill="url(#pfBg)" fill-opacity=".8" stroke="#5cf7a6" stroke-width="1.5"/>`;
-  items.forEach((x, i) => { const [px, py] = at(i, Math.max(.05, x.f || 0)); s += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="9" fill="transparent"><title>${esc(x.l)}: ${x.f == null ? 'sem dado' : 'P' + Math.round(x.f * 100)}${x.vt ? ' · ' + x.vt : ''}</title></circle>`; });
-  return `<svg class="pfrad" viewBox="-285 -200 570 400">${s}</svg>`;
+  const n = items.length, R = 150;
+  const ang = i => (-90 + i * 360 / n) * Math.PI / 180;
+  const at = (i, f) => [Math.cos(ang(i)) * R * f, Math.sin(ang(i)) * R * f];
+  const P = items.map((x, i) => at(i, x.f == null ? 0 : Math.max(.03, x.f)));
+  let s = '';
+  // fatias de fundo por área: cada eixo ocupa meia fatia para cada lado
+  items.forEach((x, i) => {
+    const c = (RAD_AREA[x.c] || RAD_AREA.ger)[1], a0 = ang(i - .5), a1 = ang(i + .5);
+    s += `<path d="M0,0 L${(Math.cos(a0) * R).toFixed(1)},${(Math.sin(a0) * R).toFixed(1)} A${R},${R} 0 0 1 ${(Math.cos(a1) * R).toFixed(1)},${(Math.sin(a1) * R).toFixed(1)} Z" fill="${c}" fill-opacity=".07"/>`;
+  });
+  [.25, .5, .75, 1].forEach(f => s += `<circle cx="0" cy="0" r="${R * f}" fill="none" stroke="rgba(255,255,255,${f === .5 ? .35 : f === 1 ? .18 : .07})"${f === .5 ? ' stroke-dasharray="4 4"' : ''}/>`);
+  items.forEach((x, i) => { const [ex, ey] = at(i, 1); s += `<line x1="0" y1="0" x2="${ex.toFixed(1)}" y2="${ey.toFixed(1)}" stroke="rgba(255,255,255,.06)"/>`; });
+  s += `<text x="3" y="${-R * .5 - 3}" class="rv">mediana</text>`;
+  s += `<path d="M${P.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' L')} Z" fill="#3ee08f" fill-opacity=".22" stroke="#5cf7a6" stroke-width="2" stroke-linejoin="round"/>`;
+  items.forEach((x, i) => {
+    const [px, py] = P[i], tip = `${esc(x.l)}: ${x.f == null ? 'sem dado' : 'P' + Math.round(x.f * 100) + ' (melhor que ' + Math.round(x.f * 100) + '% dos jogadores da posição)'}${x.vt ? ' · ' + x.vt : ''}`;
+    if (x.f != null) s += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="4.5" fill="${pctCol(x.f)}" stroke="#0d1220" stroke-width="1.5"/>`;
+    const [lx, ly] = at(i, 1.12), anc = lx < -12 ? 'end' : lx > 12 ? 'start' : 'middle';
+    s += `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="${anc}" class="rl ${x.f == null ? 'na' : ''}">${esc(x.l.toUpperCase())} <tspan class="rp" fill="${x.f == null ? '#5b6680' : pctCol(x.f)}">${x.f == null ? '–' : Math.round(x.f * 100)}</tspan><title>${tip}</title></text>`;
+    s += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="10" fill="transparent"><title>${tip}</title></circle>`;
+  });
+  const areas = [...new Set(items.map(x => x.c || 'ger'))];
+  return `<div class="pfradw"><svg class="pfrad" viewBox="-300 -190 600 380">${s}</svg>
+    <div class="radlg">${areas.map(c => `<span><i style="background:${(RAD_AREA[c] || RAD_AREA.ger)[1]}"></i>${(RAD_AREA[c] || RAD_AREA.ger)[0]}</span>`).join('')}</div>
+    <div class="radtx">Cada ponta é uma estatística. O número é o <b>percentil</b>: quanto mais longe do centro, melhor ele é que os outros da mesma posição na liga (por 90 min). Fora do anel tracejado = melhor que metade deles.</div></div>`;
 }
 // mapa de calor: cada toque vira uma mancha; a soma é colorida do roxo ao rosa
 function scHeat(cv, pts) {
@@ -4974,11 +5524,65 @@ const PF_PITCH = `<svg class="pfpitch" viewBox="0 0 105 68" preserveAspectRatio=
 
 function scPerfil(D, pid) {
   const el = $('#scb'), p0 = D.byId.get(pid), v = scView;
-  // "comparar com": as posições que o FotMob lista para ele (até 3)
-  const alts = p0 ? [...new Set((p0.pos || []).map(c => scPos([c])))].filter(g => (g === 'gol') === (p0.g === 'gol')) : [];
+  // "comparar com": só as posições em que ele foi TITULAR em 3+ jogos da temporada (escalação de cada partida no FotMob);
+  // a lista de posições do FotMob inclui qualquer improviso (Igor Gomes: ponta, volante, meia e centroavante)
+  const pc = PF_POS[pid];
+  if (p0 && !pc) fmPlayerPage(p0).then(d => { PF_POS[pid] = pfPosFrom(d); const r = route(); if (r.view === 'scout' && r.mode === 'perfil' && +r.arg === pid && r.code === D.code) scPerfil(D, pid); }).catch(() => { PF_POS[pid] = {}; });
+  const alts = !p0 ? [] : !pc ? [p0.g] : [p0.g, ...Object.keys(pc).filter(g => g !== p0.g && pc[g] >= 3 && (g === 'gol') === (p0.g === 'gol')).sort((a, b) => pc[b] - pc[a])];
   const as = p0 && v.pfAs[pid] && alts.includes(v.pfAs[pid]) ? v.pfAs[pid] : p0 && p0.g;
   const p = p0 && as !== p0.g ? {...p0, g: as, g0: p0.g} : p0;
-  if (!p) { el.innerHTML = `<div class="card"><div class="empty">Jogador não encontrado nesta liga${D.cur ? '' : ' nesta temporada'}. <a href="#/scout/${D.code}/ranking" style="color:var(--acc)">Voltar ao ranking</a></div></div>`; return; }
+  if (!p) {
+    el.innerHTML = `<div class="card"><div class="empty">Jogador não encontrado nas listas da ${esc(LEAGUES[D.code].name)} ${esc(D.season)} (não jogou nenhum minuto nela). <span id="pfOld">Procurando onde ele jogou em ${esc(D.season)}…</span> <a href="#/scout/${D.code}/ranking" style="color:var(--acc)">Voltar ao ranking</a></div></div>`;
+    (async () => {
+      // 1) o mesmo ano em outra liga: o histórico da página do jogador no FotMob diz onde ele estava
+      const look = () => Object.values(SC_BY).map(x => x && x.byId && x.byId.get(pid)).find(Boolean) || [...PS.idx, ...PS.old].find(x => x.id === pid);
+      let known = look();
+      // aberto direto num ano antigo: o nome ainda não está carregado (índice da busca ou outra temporada desta liga)
+      if (!known) { try { await psLoad(); } catch (e) {} known = look(); }
+      if (!known) for (const x of (D.seasons || []).filter(x => String(x.sid) !== String(D.sid)).slice(0, 3)) {
+        try { const q = (await scoutData(D.code, null, x.sid)).byId.get(pid); if (q) { known = q; break; } } catch (e) {}
+      }
+      if ($('#scb') !== el || route().arg != pid) return;
+      const nm = known && (known.name || known.n);
+      if (nm) try {
+        const d = await fmPlayerPage({id: pid, name: nm}), yr = parseInt(D.season), byFid = new Map(scLeagues().map(c => [String(FOTMOB[c]), c]));
+        const cands = [];
+        ((d && d.statSeasons) || []).forEach(ss => {
+          const y = parseInt(ss.seasonName), end = /\/(\d{4})/.exec(ss.seasonName || ''), rank = ss.seasonName === D.season ? 3 : y === yr ? 2 : end && +end[1] === yr ? 1 : 0;
+          if (rank) (ss.tournaments || []).forEach(t => { const c = byFid.get(String(t.tournamentId)); if (c && c !== D.code) cands.push({c, y, sn: ss.seasonName, rank}); });
+        });
+        cands.sort((a, b) => b.rank - a.rank);
+        for (const k of cands) {
+          try {
+            const s = await fmSeason(FOTMOB[k.c]), pk = fmPick(s, k.y); if (!pk) continue;
+            const D2 = await scoutData(k.c, null, pk.sid);
+            if (D2.byId.get(pid)) {
+              if ($('#scb') !== el || route().arg != pid) return; // usuário já saiu daqui
+              scView.sea[k.c] = String(pk.sid) === String(s.sid) ? '' : String(pk.sid);
+              toast(`Em ${esc(k.sn)}, ${esc(nm)} jogou na ${esc(LEAGUES[k.c].name)}: abrindo o perfil dessa temporada.`);
+              location.hash = `#/scout/${k.c}/perfil/${pid}`; return;
+            }
+          } catch (e) {}
+        }
+      } catch (e) {}
+      // 2) liga sem Scout naquele ano (Peru 2023, p. ex.): resumo da temporada montado pelas partidas, sem percentis
+      if (nm) {
+        { const o = $('#pfOld'); if (o) o.textContent = `Em ${D.season} ele não jogou em nenhuma liga com Scout. Montando a temporada dele pelas partidas…`; }
+        try {
+          const r = await pmSeason({id: pid, name: nm}, D.season, null, (a, b) => { const o = $('#pfOld'); if (o) o.textContent = `Em ${D.season} ele não jogou em nenhuma liga com Scout. Montando a temporada pelas partidas… ${a} de ${b}`; });
+          if ($('#scb') !== el || route().arg != pid) return;
+          if (r.games.length) { el._p = {...(known || {}), id: pid, name: nm}; el._D = D; el.innerHTML = pfSeasonCard(r, el._p, D); bindSeasonCard(r, el); return; }
+        } catch (e) {}
+      }
+      // 3) nada nesse ano: outras temporadas desta liga
+      { const o = $('#pfOld'); if (o) o.textContent = `Em ${D.season} ele não aparece em nenhuma liga do Scout. Procurando em outras temporadas…`; }
+      for (const x of (D.seasons || []).filter(x => String(x.sid) !== String(D.sid)).slice(0, 3)) {
+        try { const D2 = await scoutData(D.code, null, x.sid), q = D2.byId.get(pid); if (q) { const o = $('#pfOld'); if (o) { o.innerHTML = `${esc(q.name)} jogou ${num(q.min)} min em ${esc(D2.season)} (${esc(q.team)}). <button class="chip on" id="pfOldGo">Abrir ${esc(D2.season)}</button>`; $('#pfOldGo').onclick = () => { scView.sea[D.code] = String(x.sid); go(); }; } return; } } catch (e) {}
+      }
+      const o = $('#pfOld'); if (o) o.textContent = 'Também não aparece nas temporadas anteriores.';
+    })();
+    return;
+  }
   const p90 = v.p90, pos = SC_POSN[p.g], gk = p.g === 'gol', side = scSide(p0);
   const npeer = D.players.filter(x => x.g === p.g && x.min >= D.q).length;
   const X = PF[p0.id + '|' + D.code];
@@ -4993,7 +5597,7 @@ function scPerfil(D, pid) {
   const others = (D.seasons || []).filter(x => String(x.sid) !== String(D.sid));
   const tab = v.pfTab || 'geral';
   const aCol = f => f == null ? '#5b6680' : pctCol(f);
-  let h = `<div class="ctl" style="margin-bottom:12px"><a class="chip" href="#/scout/${D.code}/ranking">‹ Ranking</a><div class="seg" style="margin:0"><button class="${!p90 ? 'on' : ''}" data-scp90="0">Total</button><button class="${p90 ? 'on' : ''}" data-scp90="1">Por 90 min</button></div>${alts.length > 1 ? `<div class="scf"><span class="k">Comparar com</span><div class="seg" style="margin:0">${alts.map(g => `<button class="${g === p.g ? 'on' : ''}" data-pfas="${g}">${esc(SC_POSN[g][1])}${g === p0.g ? '' : ' (2ª)'}</button>`).join('')}</div></div>` : ''}${scPadjSeg(D)}</div>
+  let h = `<div class="ctl" style="margin-bottom:12px"><a class="chip" href="#/scout/${D.code}/ranking">‹ Ranking</a><div class="seg" style="margin:0"><button class="${!p90 ? 'on' : ''}" data-scp90="0">Total</button><button class="${p90 ? 'on' : ''}" data-scp90="1">Por 90 min</button></div>${alts.length > 1 ? `<div class="scf"><span class="k">Comparar com</span><div class="seg" style="margin:0">${alts.map(g => `<button class="${g === p.g ? 'on' : ''}" data-pfas="${g}" title="${g === p0.g ? 'Posição principal dele no FotMob' : 'Posição em que ele também foi titular'}${pc && pc[g] ? ` · titular em ${pc[g]} jogos aqui` : ''}">${esc(SC_POSN[g][1])}${g === p0.g ? '' : ' (2ª)'}${pc && pc[g] ? ` <small>${pc[g]} j</small>` : ''}</button>`).join('')}</div></div>` : ''}${scPadjSeg(D)}</div>
   <div class="pf2"><div class="pf2l">
     <div class="card pfh2" style="--tc:${scColor(p.color)}">
       <div class="pfa">${scAv(p, 'xl')}<div class="pfn"><h2>${esc(p.name)} <button class="pfst ${inWatch(p) ? 'on' : ''}" id="pfStar" title="${inWatch(p) ? 'Na minha lista (clique para tirar)' : 'Observar: pôr na minha lista'}">${inWatch(p) ? '★' : '☆'}</button></h2>
@@ -5008,19 +5612,21 @@ function scPerfil(D, pid) {
   </div>
   <div class="card pfheat"><div class="card-h"><b>Mapa de calor</b><span class="r" id="pfHeatN">${X && X.heat ? `${num(X.heat.length)} toques na temporada` : ''}</span></div><div class="card-b"><div class="pfhw">${X && X.heat ? `<canvas id="pfHeatCv"></canvas>` : `<div class="pfhmsg">${X ? esc(X.heatMsg || 'Sem mapa de calor no FotMob.') : 'Carregando…'}</div>`}${PF_PITCH}</div><div class="pfdir"><span>Defende</span><i></i><span>Ataca</span></div></div></div>
   </div>
+  <div class="card" id="pfTemp"><div class="card-h"><b>Temporada completa</b><span class="r">todas as competições · FotMob</span></div><div class="card-b"><div class="sk" style="height:130px"></div></div></div>
   <div class="tabs pftabs"><a class="tab ${tab === 'geral' ? 'on' : ''}" href="#" data-pftab="geral">Visão geral</a><a class="tab ${tab === 'hist' ? 'on' : ''}" href="#" data-pftab="hist">Histórico</a></div>`;
   if (tab === 'geral') {
     const rk = v.pfRadar || 'quant';
     const keys = SC_RQ[rk + (gk ? 'Gk' : '')].filter(k => D.stats.includes(SC_ST[k]));
-    let items = keys.map(k => { const st = SC_ST[k], val = scVal(p, st, p90); return {l: st.s || st.l, f: scPct(D, p, st, p90), vt: val == null ? '' : scFmt(val, st, p90)}; });
-    if (rk === 'qual' && X && X.ex && !gk) [['duel_won_percent', 'Duelos %'], ['aerials_won_percent', 'Aéreos %'], ['crosses_succeeeded_accuracy', 'Cruzam. %']].forEach(([k, sl]) => { const e = X.ex[k]; if (e) items.push({l: sl, f: e.f90, vt: num(e.v, 1) + '%'}); });
+    let items = keys.map(k => { const st = SC_ST[k], val = scVal(p, st, p90); return {l: st.s || st.l, c: st.c, f: scPct(D, p, st, p90), vt: val == null ? '' : scFmt(val, st, p90)}; });
+    if (rk === 'qual' && X && X.ex && !gk) [['crosses_succeeeded_accuracy', 'Cruzam. %', 'cri'], ['duel_won_percent', 'Duelos %', 'def'], ['aerials_won_percent', 'Aéreos %', 'def']].forEach(([k, sl, c]) => { const e = X.ex[k]; if (e) items.push({l: sl, c, f: e.f90, vt: num(e.v, 1) + '%'}); });
+    { const ord = {ata: 0, cri: 1, def: 2, ger: 3, gol: 4}; items = items.map((x, i) => ({...x, i})).sort((a, b) => (ord[a.c] ?? 3) - (ord[b.c] ?? 3) || a.i - b.i); }
     h += `<div class="pf3"><div class="card"><div class="card-h"><b>Radar</b><div class="seg pfrq"><button class="${rk === 'quant' ? 'on' : ''}" data-pfrq="quant" title="Volume: quanto ele faz por 90 minutos">Quantitativo</button><button class="${rk === 'qual' ? 'on' : ''}" data-pfrq="qual" title="Eficiência: porcentagens de acerto e nota">Qualitativo</button></div></div><div class="card-b" style="display:flex;justify-content:center">${scBlob(items)}</div></div>
       <div class="pf3r">${roles.length ? `<div class="card"><div class="card-h"><b>Funções</b><span class="r">encaixe pelo estilo</span></div><div class="card-b">${roles.map(r => `<div class="role"><div><span>${esc(r.n)}</span><b>${Math.round(r.f * 100)}%</b></div><i><em style="width:${r.f * 100}%"></em></i></div>`).join('')}</div></div>` : ''}
         <div class="card"><div class="card-h"><b>Jogadores parecidos</b><select class="rxsel" id="pfSimIn" style="margin-left:auto"><option value="">Nesta liga</option><option value="*" ${v.pfSimIn === '*' ? 'selected' : ''}>Todas as ligas</option></select><button class="chip sm ${v.twinSame !== false ? 'on' : ''}" id="pfSame" title="Mostrar só quem joga na mesma posição" style="margin-left:6px">Mesma posição</button></div><div id="pfSim"><div class="sk" style="height:200px;margin:12px"></div></div></div></div></div>
-      <div class="pfcards" id="pfCards"></div>`;
+      <div class="ctl pfcm" id="pfCm"></div><div class="pfcards" id="pfCards"></div>`;
   } else {
     h += `<div class="card" id="pfEvo"><div class="card-h"><b>Evolução jogo a jogo</b><span class="r">todas as competições · FotMob</span></div><div class="card-b"><div class="sk" style="height:240px"></div></div></div>
-    ${others.length ? `<div class="card"><div class="card-h"><b>Comparar com outra temporada</b><select class="rxsel" id="pfSea" style="margin-left:10px"><option value="">— escolha —</option>${others.map(x => `<option value="${x.sid}">${esc(x.name)}</option>`).join('')}</select><span class="r">mesmo jogador, mesma liga</span></div><div id="pfSeaBox"></div></div>` : ''}`;
+    <div class="card"><div class="card-h"><b>Comparar com outra temporada</b><select class="rxsel" id="pfSea" style="margin-left:10px"><option value="">— escolha —</option>${others.length ? `<optgroup label="${esc(LEAGUES[D.code].name)}">${others.map(x => `<option value="${D.code}|${x.sid}">${esc(LEAGUES[D.code].name)} ${esc(x.name)}</option>`).join('')}</optgroup>` : ''}<optgroup id="pfSeaX" label="Outras ligas (carregando…)"></optgroup></select><span class="r">mesmo jogador, qualquer liga em que atuou</span></div><div id="pfSeaBox"></div></div>`;
   }
   h += `<div class="hint">Percentis contra os ${esc(pos[1].toLowerCase())} da ${esc(LEAGUES[D.code].name)} com pelo menos ${num(D.q)} minutos; "37º" = lugar entre eles${p.min < D.q ? ` (${esc(p.name)} jogou menos que isso, então os números dele têm pouca amostra)` : ''}.${p.fill && p.fill.length ? ` Como jogou menos da metade das rodadas, o FotMob não o coloca nas listas da liga: os números por 90 dele vieram da página do jogador.` : ''}${p.g0 ? ` Comparado com os ${esc(SC_POSN[p.g][1].toLowerCase())} (2ª posição dele; a principal é ${esc(SC_POSN[p.g0][1].toLowerCase())}).` : ''} Índice e atributos (0 a 99) são a média dos percentis, com pesos que mudam conforme a posição. Atributos e índice são sempre por 90 minutos. Linhas marcadas com "FotMob" e o atributo FIS* usam o percentil calculado pelo próprio FotMob (essas estatísticas só existem na página do jogador); por isso o FIS fica fora do índice.</div>`;
   el.innerHTML = h;
@@ -5048,32 +5654,171 @@ function scPerfil(D, pid) {
     if (se) se.onchange = async () => {
       const box = $('#pfSeaBox'); if (!se.value) { box.innerHTML = ''; return; }
       box.innerHTML = `<div class="card-b"><div class="sk" style="height:200px"></div></div>`;
-      let D2; try { D2 = await scoutData(D.code, null, se.value); } catch (e) { box.innerHTML = `<div class="empty">Não foi possível carregar essa temporada (${esc(e.message)}).</div>`; return; }
-      const p2 = D2.byId.get(p.id);
-      box.innerHTML = p2 ? `<div class="tsum flat">${[['Minutos', num(p.min), num(p2.min)], ['Jogos', p.mp, p2.mp], ['Time', esc(p.team), esc(p2.team)]].map(([k, a, b]) => `<div><span>${k}</span><b>${a} <small style="color:var(--mut)">× ${b}</small></b></div>`).join('')}</div>` + scDuel(D, p, D2, p2, `${D.season}`, `${D2.season}`).replace('<div class="card">', '<div>')
-        : `<div class="empty">${esc(p.name)} não jogou a ${esc(LEAGUES[D.code].name)} ${esc(D2.season)}.</div>`;
+      // valor "liga|sid" (temporadas da liga atual) ou "liga|y:ano" (outras ligas, vindas da página do jogador)
+      const [code2, rest] = se.value.split('|');
+      let D2; try {
+        let sid = rest;
+        if (rest.startsWith('y:')) { const s = await fmSeason(FOTMOB[code2]), pk = fmPick(s, parseInt(rest.slice(2))); if (!pk) throw new Error('o FotMob não tem as listas dessa temporada'); sid = pk.sid; }
+        D2 = await scoutData(code2, null, sid);
+      } catch (e) { box.innerHTML = `<div class="empty">Não foi possível carregar essa temporada (${esc(e.message)}).</div>`; return; }
+      const p2 = D2.byId.get(p.id), other = code2 !== D.code;
+      const la = other ? `${LEAGUES[D.code].name} ${D.season}` : `${D.season}`, lb = other ? `${LEAGUES[code2].name} ${D2.season}` : `${D2.season}`;
+      const val0 = se.value;
+      const draw = msg => { if ($('#pfSeaBox') !== box || se.value !== val0) return; box.innerHTML = p2 ? `<div class="tsum flat">${[['Minutos', num(p.min), num(p2.min)], ['Jogos', p.mp, p2.mp], ['Time', esc(p.team), esc(p2.team)]].map(([k, a, b]) => `<div><span>${k}</span><b>${a} <small style="color:var(--mut)">× ${b}</small></b></div>`).join('')}</div>` + scDuel(D, p, D2, p2, la, lb).replace('<div class="card">', '<div>')
+          + (msg ? `<div class="hint" style="padding:0 18px 6px">${msg}</div>` : '')
+          + (other ? `<div class="hint" style="padding:0 18px 14px">Cada percentil é contra os jogadores da mesma posição na própria liga daquela temporada (${esc(LEAGUES[D.code].name)} × ${esc(LEAGUES[code2].name)}). Os números brutos por 90 são comparáveis; os percentis mostram o quanto ele se destacava em cada liga, não o nível das ligas.</div>` : '')
+        : `<div class="empty">${esc(p.name)} não aparece nas listas da ${esc(LEAGUES[code2].name)} ${esc(D2.season)} (jogou pouco ou o FotMob não tem os dados dele).</div>`; };
+      // quem jogou menos da metade das rodadas fica fora das listas "por 90" do FotMob (finalizações, desarmes…):
+      // completa somando as partidas do time dele naquela temporada
+      const gaps = p2 && !p2.pmTried && D2.stats.some(st => p2.v[st.k] == null && st.t !== 't');
+      draw(gaps ? '⏳ Completando o que falta nas listas do FotMob com as partidas dele nessa temporada…' : p2 && p2.pmMsg);
+      if (gaps) { await pmFillSeason(D2, p2, (a, b) => draw(`⏳ Completando o que falta nas listas do FotMob com as partidas dele nessa temporada… ${a} de ${b}`)); draw(p2.pmMsg); }
     };
   }
-  scEvo(p);
+  scEvo(p, D);
   if (!X) scPfLoad(D, p0);
   if (!p0.fillTried) scFill(D, p0).then(ch => { const r = route(); if (ch && r.view === 'scout' && r.mode === 'perfil' && +r.arg === p0.id) scPerfil(D, p0.id); });
 }
 // três cartões (Ataque / Criação / Defesa) com valor, percentil e lugar na posição; "+N" mostra o resto
-function scPfCards(D, p, p90) {
+const PF_POS = {}; // id → {grupo: jogos como titular nessa posição}
+function pfPosFrom(d) {
+  const c = {};
+  ((d && d.recentMatches) || []).forEach(m => { if (m.minutesPlayed > 0 && !m.subbedIn && !m.onBench && m.lineupPositionId != null) { const g = scPos([m.lineupPositionId]); c[g] = (c[g] || 0) + 1; } });
+  return c;
+}
+// --- todas as competições: soma as estatísticas do jogador partida a partida (página de cada jogo no FotMob) ---
+const PM_N = {mn: 'minutes_played', as: 'assists', goals: 'goals', xg: 'expected_goals', npxg: 'expected_goals_non_penalty', xgot: 'expected_goals_on_target_variant', xa: 'expected_assists', sh: 'total_shots', sot: 'ShotsOnTarget',
+  tob: 'touches_opp_box', bcm: 'big_chance_missed_title', pw: 'penalties_won', cc: 'chances_created', bcc: 'big_chance_created_team_title', lbp: 'line_breaking_passes', tk: 'matchstats.headers.tackles',
+  int: 'interceptions', rec: 'recoveries', da: 'defensive_actions', clr: 'clearances', blk: 'shot_blocks', fl: 'fouls', err: 'errors_led_to_shot', tch: 'touches', disp: 'dispossessed', dp: 'dribbled_past',
+  wf: 'was_fouled', dw: 'duel_won', dl: 'duel_lost', sv: 'saves', gc: 'goals_conceded', gp: 'goals_prevented', hc: 'keeper_high_claim', sw: 'keeper_sweeper', rt: 'rating_title'};
+const PM_F = {pass: 'accurate_passes', lb: 'long_balls_accurate', dr: 'dribbles_succeeded', cr: 'accurate_crosses', aer: 'aerials_won'};
+async function pmGet(mid, pid) {
+  const k = `cl_pm4_${mid}_${pid}`;
+  try { const c = JSON.parse(localStorage.getItem(k) || 'null'); if (c) return c.none ? null : c; } catch (e) {}
+  const path = '/match/' + mid;
+  let pp; try { pp = await fmPage(path, 600000); } finally { fmPP.delete(fmUrlOf(path)); } // página de ~1 MB: não guarda na memória
+  const c = pp && pp.content, ps = c && c.playerStats && c.playerStats[pid];
+  if (!ps) { if (c && c.playerStats && Object.keys(c.playerStats).length) try { localStorage.setItem(k, '{"none":1}'); } catch (e) {} return null; }
+  // chaves que a partida publica para alguém (estadual sem xG, por exemplo): ausente para ele = 0; ausente na partida = sem dado
+  const av = new Set(); Object.values(c.playerStats).forEach(x => (x.stats || []).forEach(g => Object.values(g.stats || {}).forEach(s => s && av.add(s.key))));
+  const mine = {}; (ps.stats || []).forEach(g => Object.values(g.stats || {}).forEach(s => { if (s && s.stat) mine[s.key] = s.stat; }));
+  const o = {v: {}, f: {}};
+  Object.entries(PM_N).forEach(([n, key]) => { if (av.has(key)) o.v[n] = +((mine[key] || {}).value) || 0; });
+  Object.entries(PM_F).forEach(([n, key]) => { if (av.has(key)) o.f[n] = [+((mine[key] || {}).value) || 0, +((mine[key] || {}).total) || 0]; });
+  const shots = ((c.shotmap && c.shotmap.shots) || []).filter(s => String(s.playerId) === String(pid) && /penalty/i.test(s.situation || ''));
+  o.ps = shots.length; o.pg = shots.filter(s => s.eventType === 'Goal').length;
+  // cartões (lances da partida) e titular (escalação): a estatística do jogador na partida não traz
+  const evs = c.matchFacts && c.matchFacts.events && c.matchFacts.events.events;
+  if (evs) { const mc = evs.filter(e => e.type === 'Card' && e.player && String(e.player.id) === String(pid)); o.rc = mc.filter(e => /red/i.test(e.card || '')).length;
+    // como a lista da liga: o amarelo que virou expulsão (segundo amarelo = "YellowRed") não conta como amarelo
+    o.yc = Math.max(0, mc.filter(e => e.card === 'Yellow').length - mc.filter(e => e.card === 'YellowRed').length); }
+  const lu = c.lineup;
+  if (lu && (lu.homeTeam || lu.awayTeam)) o.st = [lu.homeTeam, lu.awayTeam].some(t => t && (t.starters || []).some(x => String(x.id) === String(pid)));
+  try { localStorage.setItem(k, JSON.stringify(o)); } catch (e) {}
+  return o;
+}
+// temporada passada / outra liga: soma as partidas do time dele (lista de jogos da liga naquela temporada) e
+// preenche só os indicadores em que ele não aparece nas listas
+async function pmFillSeason(D2, p2, onProg) {
+  p2.pmTried = 1;
+  try {
+    const L = await fmLeague(D2.code, D2.cur ? undefined : parseInt(D2.season));
+    const tid = String(p2.teamId), now = Date.now();
+    const ms = L.matches.filter(m => m.status && new Date(m.status.utcTime) < now && !m.status.cancelled && [m.home, m.away].some(t => t && String(t.id) === tid));
+    if (!ms.length) { p2.pmMsg = 'Não achei as partidas do time dele nessa temporada no FotMob; o que tem "–" é falta de dado, não zero.'; return; }
+    const games = []; let n = 0;
+    await pool(ms, 4, async m => { try { const o = await pmGet(m.id, p2.id); if (o && o.v.mn > 0) games.push({m: {minutesPlayed: o.v.mn, goals: o.v.goals || 0, assists: o.v.as || 0, yellowCards: 0, ratingProps: {rating: o.v.rt}}, o}); } catch (e) {} onProg && onProg(++n, ms.length); });
+    if (!games.length) { p2.pmMsg = 'As partidas dessa temporada não têm as estatísticas dele no FotMob; o que tem "–" é falta de dado, não zero.'; return; }
+    const syn = pmPlayer(p2, games), got = [];
+    D2.stats.forEach(st => { if (p2.v[st.k] == null && st.t !== 't' && syn.v[st.k] != null) { p2.v[st.k] = syn.v[st.k]; got.push(st.s || st.l); } });
+    D2.cache = {};
+    p2.pmMsg = got.length ? `Ele jogou menos da metade das rodadas, então o FotMob não o põe nas listas "por 90" dessa liga. ${got.length} indicadores vieram da soma das ${games.length} partidas dele (${num(syn.min)} min) nas páginas de jogo do FotMob.` : '';
+  } catch (e) { p2.pmMsg = `Não deu para completar com as partidas (${esc(e.message)}); o que tem "–" é falta de dado, não zero.`; }
+}
+const PF_ALL = {}; // id → {games, total, busy, n}
+async function pmLoad(p, onProg) {
+  const d = await fmPlayerPage(p);
+  const ms = ((d && d.recentMatches) || []).filter(m => m.playedInMatch !== false && m.minutesPlayed > 0);
+  const games = []; let n = 0;
+  await pool(ms, 4, async m => { try { const o = await pmGet(m.id, p.id); if (o) games.push({m, o}); } catch (e) {} onProg && onProg(++n, ms.length); });
+  return {games, total: ms.length};
+}
+// jogador "sintético" com os mesmos campos das listas da liga → os cartões e percentis funcionam sem mudar nada
+function pmPlayer(p, games) {
+  const S = {}, M = {};
+  let min = 0, gl = 0, as = 0, yc = 0, cs = 0, rts = [];
+  games.forEach(({m, o}) => {
+    const mn = m.minutesPlayed || 0; min += mn; gl += m.goals || 0; as += m.assists || 0; yc += m.yellowCards || 0;
+    Object.entries(o.v).forEach(([k, x]) => { S[k] = (S[k] || 0) + x; M[k] = (M[k] || 0) + mn; });
+    Object.entries(o.f).forEach(([k, [a, b]]) => { S[k] = (S[k] || 0) + a; S[k + 'T'] = (S[k + 'T'] || 0) + b; M[k] = (M[k] || 0) + mn; });
+    S.ps = (S.ps || 0) + (o.ps || 0); S.pg = (S.pg || 0) + (o.pg || 0);
+    if (o.v.gc === 0 && mn >= 60) cs++;
+    const r = parseFloat(m.ratingProps && m.ratingProps.rating); if (r > 0) rts.push(r);
+  });
+  const p9 = k => M[k] ? S[k] / M[k] * 90 : null; // por 90, só nos jogos em que a partida tem esse dado
+  const tt = k => M[k] ? S[k] / M[k] * min : null; // total (projetado se algum jogo não tem o dado)
+  const pc = (k, mn) => (S[k + 'T'] || 0) >= mn ? S[k] / S[k + 'T'] * 100 : null;
+  const sh = S.sh || 0, pg = S.pg || 0;
+  const v = {
+    goals: gl, np_goals: Math.max(0, gl - pg), goal_assist: as, _goals_and_goal_assist: gl + as, yellow_card: games.some(g => g.m.yellowCards == null) ? null : yc,
+    expected_goals: tt('xg'), np_xg: M.npxg ? tt('npxg') : M.xg ? Math.max(0, tt('xg') - PEN_XG * pg) : null, expected_goalsontarget: tt('xgot'),
+    total_scoring_att: p9('sh'), ontarget_scoring_att: p9('sot'),
+    conv: M.sh && sh - (S.ps || 0) >= 10 ? Math.max(0, ((S.goals || 0) - pg) / (sh - (S.ps || 0)) * 100) : null,
+    sot_pct: M.sot && sh >= 10 ? (S.sot || 0) / sh * 100 : null, fin_shot: M.xgot && M.xg && sh >= 10 ? ((S.xgot || 0) - (S.xg || 0)) / sh : null,
+    touches_in_opp_box: p9('tob'), big_chance_missed: tt('bcm'), penalty_won: null, // "penalties_won" da partida não bate com a lista da liga (Pedro: 10 × 2)
+    expected_assists: tt('xa'), total_att_assist: tt('cc'), big_chance_created: tt('bcc'), lbp_total: p9('lbp'),
+    accurate_pass: p9('pass'), pass_pct: pc('pass', 100), accurate_long_balls: p9('lb'), lb_pct: pc('lb', 15), won_contest: p9('dr'), drib_pct: pc('dr', 10),
+    total_tackle: p9('tk'), interception: p9('int'), ball_recovery: p9('rec'), defensive_contributions: p9('da'), effective_clearance: p9('clr'), outfielder_block: p9('blk'),
+    fouls: p9('fl'), error_lead_to_shot: tt('err'),
+    saves: p9('sv'), goals_conceded: p9('gc'), _save_percentage: (S.sv || 0) + (S.gc || 0) > 0 ? S.sv / (S.sv + S.gc) * 100 : null, _goals_prevented: tt('gp'),
+    clean_sheet: M.gc ? cs : null, total_high_claim: p9('hc'), total_keeper_sweeper: p9('sw'),
+    rating: rts.length >= 5 ? rts.reduce((a, b) => a + b, 0) / rts.length : null};
+  const ex = {fouls_won: p9('wf'), crosses_succeeeded: p9('cr'), crosses_succeeeded_accuracy: pc('cr', 10), touches: p9('tch'), dispossessed: p9('disp'),
+    duel_won: p9('dw'), duel_won_percent: M.dw && (S.dw || 0) + (S.dl || 0) > 0 ? S.dw / (S.dw + S.dl) * 100 : null, aerials_won: p9('aer'), aerials_won_percent: pc('aer', 5), dribbled_past: p9('dp')};
+  return {...p, min, mp: games.length, v, exAll: ex, all: true, fill: null};
+}
+let pfCardsRedraw = null;
+function scPfCards(D, p0, p90) {
   const box = $('#pfCards'); if (!box) return;
-  const gk = p.g === 'gol', X = PF[p.id + '|' + D.code], open = scView.pfOpen || (scView.pfOpen = {});
+  pfCardsRedraw = () => { if ($('#pfCards') === box) scPfCards(D, p0, p90); };
+  const cm = $('#pfCm'), lgn = LEAGUES[D.code].name, all = !!scView.pfAll, comp = pfTemp.comp, ak = p0.id + '|' + D.code + '|' + D.sid;
+  if (cm) {
+    cm.innerHTML = `<div class="seg" style="margin:0"><button class="${!all ? 'on' : ''}" data-pfall="0">Só ${esc(lgn)}</button><button class="${all ? 'on' : ''}" data-pfall="1">${comp ? esc(comp) : 'Todas as competições'}</button></div><span class="r" id="pfCmS"></span>`;
+    cm.querySelectorAll('[data-pfall]').forEach(b => b.onclick = () => { scView.pfAll = b.dataset.pfall === '1'; scPfCards(D, p0, p90); });
+  }
+  let p = p0;
+  if (all) {
+    const st = PF_ALL[ak];
+    if (!st || (!st.games && !st.busy)) {
+      const s = PF_ALL[ak] = {busy: true, n: 0, of: 0};
+      (D.cur ? pmLoad : (pp, cb) => pmPast(D, pp, cb))(p0, (a, b) => { s.n = a; s.of = b; const e = $('#pfCmS'); if (e) e.textContent = `lendo as partidas… ${a} de ${b}`; })
+        .then(r => { Object.assign(s, r, {busy: false}); }, e => { s.busy = false; s.err = e.message; })
+        .then(() => { if (pfCardsRedraw) pfCardsRedraw(); });
+    }
+    const s = PF_ALL[ak];
+    if (s.err) { box.innerHTML = `<div class="card"><div class="empty">Não deu para ler as partidas no FotMob (${esc(s.err)}).</div></div>`; return; }
+    if (s.busy) { box.innerHTML = `<div class="card" style="grid-column:1/-1"><div class="scload">Somando as estatísticas de cada partida da temporada… <b>${s.n} de ${s.of || '?'}</b><br><small>na primeira vez demora (uma página do FotMob por jogo); depois fica guardado</small></div></div>`; const e = $('#pfCmS'); if (e) e.textContent = ''; return; }
+    const games = s.games.filter(g => !comp || g.m.leagueName === comp);
+    if (!games.length) { box.innerHTML = `<div class="card" style="grid-column:1/-1"><div class="empty">Sem estatísticas detalhadas ${comp ? 'nessa competição' : 'nas partidas'} no FotMob.</div></div>`; return; }
+    p = pmPlayer(p0, games);
+    const e = $('#pfCmS'); if (e) e.textContent = `${games.length} jogos · ${num(p.min)} min${D.cur && s.total > s.games.length && !comp ? ` · ${s.total - s.games.length} sem estatísticas no FotMob` : ''}${D.cur ? '' : ` · ${esc(D.season)}`} · percentil contra a ${lgn}`;
+  }
+  const gk = p.g === 'gol', X = all ? null : PF[p.id + '|' + D.code], open = scView.pfOpen || (scView.pfOpen = {});
   const defs = gk ? [['gol', 'Goleiro', '#2ef28a'], ['cri', 'Passe', '#3ad1ff'], ['ger', 'Geral', '#ffd640']] : [['ata', 'Ataque', '#ff6b4a'], ['cri', 'Criação', '#3ad1ff'], ['def', 'Defesa', '#2ef28a']];
   box.innerHTML = defs.map(([c, l, col]) => {
     let rows = D.stats.filter(st => st.c === c && (!gk || c !== 'cri' || /pass|long/.test(st.k)) && (gk || st.k !== 'rating')).map(st => {
-      const val = scVal(p, st, p90), f = scPct(D, p, st, p90), rk = scRankIn(D, p, st, p90);
+      const val = scVal(p, st, p90), f = scPct(D, p, st, p90), rk = all ? null : scRankIn(D, p, st, p90);
       return {l: st.l, k: st.k, vt: scFmt(val, st, p90), f, rk, na: val == null};
     });
+    // extras da página do jogador: em "todas as competições" só o número (o percentil delas é o do FotMob, só da liga)
+    if (all && !gk) SC_PGX.filter(x => x[2] === c).forEach(([k, lab, , pc]) => { const x = p.exAll[k]; if (x == null) return; rows.push({l: lab, k, vt: pc ? num(x, 1) + '%' : num(p90 ? x : x * p.min / 90, p90 ? 2 : 0), f: null, nf: 1}); });
     if (X && X.ex && !gk) SC_PGX.filter(x => x[2] === c).forEach(([k, lab, , pc]) => { const e = X.ex[k]; if (e) rows.push({l: lab, k, vt: pc ? num(e.v, 1) + '%' : num(p90 && e.p90 != null ? e.p90 : e.v, p90 && e.p90 != null ? 2 : 0), f: p90 || pc ? e.f90 : e.fT, fm: 1}); });
     const show = open[c] ? rows : rows.slice(0, 8), more = rows.length - 8;
     return `<div class="card pfc"><div class="pfch"><span class="dot" style="background:${col}"></span><b>${l}</b>${more > 0 ? `<button class="pfmore" data-pfopen="${c}">${open[c] ? 'menos ▴' : `+${more} ▾`}</button>` : ''}</div>
-      ${show.map(r => `<div class="pfr" title="${esc(r.fm ? 'Percentil calculado pelo FotMob' : scHelp(r.k))}"><div class="pfrt"><span>${esc(r.l)}</span><b style="color:${r.na ? 'var(--mut)' : pctCol(r.f)}">${r.vt}</b><small>${r.f == null ? '' : 'P' + Math.round(r.f * 100)}${r.rk ? scRkTxt(r.rk) : r.fm ? ' FotMob' : ''}</small></div><i><em style="width:${Math.max(2, (r.f || 0) * 100)}%;background:${r.f == null ? 'transparent' : pctCol(r.f)}"></em></i></div>`).join('')}</div>`;
+      ${show.map(r => `<div class="pfr" title="${esc(r.fm ? 'Percentil calculado pelo FotMob' : r.nf ? 'Soma das partidas; o FotMob só calcula o percentil disso para a liga' : scHelp(r.k))}"><div class="pfrt"><span>${esc(r.l)}</span><b style="color:${r.na ? 'var(--mut)' : r.nf ? 'inherit' : pctCol(r.f)}">${r.vt}</b><small>${r.f == null ? (r.nf ? 'sem percentil' : '') : 'P' + Math.round(r.f * 100)}${r.rk ? scRkTxt(r.rk) : r.fm ? ' FotMob' : ''}</small></div><i><em style="width:${Math.max(2, (r.f || 0) * 100)}%;background:${r.f == null ? 'transparent' : pctCol(r.f)}"></em></i></div>`).join('')}</div>`;
   }).join('');
-  box.querySelectorAll('[data-pfopen]').forEach(b => b.onclick = () => { open[b.dataset.pfopen] = !open[b.dataset.pfopen]; scPfCards(D, p, p90); });
+  box.querySelectorAll('[data-pfopen]').forEach(b => b.onclick = () => { open[b.dataset.pfopen] = !open[b.dataset.pfopen]; scPfCards(D, p0, p90); });
+  if (all) box.insertAdjacentHTML('beforeend', `<div class="hint" style="grid-column:1/-1">Soma de ${comp ? esc(comp) : 'todas as competições'} na temporada, partida a partida (página de cada jogo no FotMob). O percentil compara esses números com os da mesma posição na ${esc(lgn)} — uma referência: a Libertadores ou a Copa do Brasil não têm jogos suficientes por jogador para uma comparação própria. Lugar no ranking (1º, 2º…) só aparece em "Só ${esc(lgn)}".</div>`);
 }
 async function scPfSim(D, p) {
   const box = $('#pfSim'); if (!box) return;
@@ -5113,7 +5858,88 @@ async function scPfLoad(D, p0) {
   function redraw() { const r = route(); if (r.view === 'scout' && r.mode === 'perfil' && +r.arg === p0.id && r.code === D.code) scPerfil(D, p0.id); }
 }
 const evoView = {m: 'rating', comp: ''};
-async function scEvo(p) {
+// jogos do time do jogador numa competição/temporada do FotMob (lista de partidas da página da competição)
+async function fmCompMatches(fid, year) {
+  const s = await fmSeason(fid), pk = fmPick(s, year); if (!pk) return [];
+  const q = String(pk.sid) !== String(s.sid) ? '?season=' + encodeURIComponent(pk.fm || pk.base || pk.name) : '';
+  const pp = await fmPage(`/leagues/${fid}/overview/${FM_SLUG[fid] || 'x'}${q}`, 3600000);
+  return (pp.fixtures && pp.fixtures.allMatches) || [];
+}
+// temporada passada inteira (todas as competições daquele ano), no mesmo formato de recentMatches + estatísticas da partida
+// resumo de uma temporada em liga sem Scout (montado pelas partidas): totais, por competição e números por 90, sem percentis
+function pfSeasonCard(r, p, D, comp = '') {
+  const G = comp ? r.games.filter(g => g.m.leagueName === comp) : r.games;
+  const comps = [...new Set(r.games.map(g => g.m.leagueName))].map(n => ({n, id: r.games.find(g => g.m.leagueName === n).m.leagueId, gs: r.games.filter(g => g.m.leagueName === n)})).sort((a, b) => b.gs.length - a.gs.length);
+  const tot = gs => { const ms = gs.map(g => g.m), min = ms.reduce((s, m) => s + m.minutesPlayed, 0), g = ms.reduce((s, m) => s + m.goals, 0), a = ms.reduce((s, m) => s + m.assists, 0), rts = ms.map(m => parseFloat(m.ratingProps.rating)).filter(x => x > 0);
+    return {j: ms.length, min, g, a, tit: ms.filter(m => m.lineupPositionId).length, y: ms.reduce((s, m) => s + (m.yellowCards || 0), 0), rc: ms.reduce((s, m) => s + (m.redCards || 0), 0), rt: rts.length ? rts.reduce((s, x) => s + x, 0) / rts.length : null}; };
+  const T = tot(G), syn = pmPlayer({...p, v: {}}, G), logo = id => `<img src="${fmLeagueLogo(id)}" alt="" onerror="this.remove()">`;
+  const rows = SC_STATS.filter(st => st.c !== 'gol' && st.k !== 'rating' && syn.v[st.k] != null).map(st => { const x = st.t === 't' ? (syn.min ? syn.v[st.k] * 90 / syn.min : null) : syn.v[st.k]; return x == null ? '' : `<div class="pfr"><div class="pfrt"><span>${esc(st.l)}</span><b>${st.t === 'sub' ? num(x, 1) : num(x, 2)}</b><small>${st.t === 'sub' ? '' : 'por 90'}</small></div></div>`; }).join('');
+  const lab = Object.fromEntries(SC_PGX.map(x => [x[0], [x[1], x[3]]]));
+  const rows2 = Object.entries(syn.exAll || {}).filter(([k, x]) => x != null && lab[k]).map(([k, x]) => `<div class="pfr"><div class="pfrt"><span>${esc(lab[k][0])}</span><b>${lab[k][1] ? num(x, 1) + '%' : num(x, 2)}</b><small>${lab[k][1] ? '' : 'por 90'}</small></div></div>`).join('');
+  return `<div class="card pfh2" style="padding:18px 22px"><div class="pfa">${scAv({id: p.id, name: p.name, color: p.color}, 'xl')}<div class="pfn"><h2>${esc(p.name)}</h2>
+      <div class="pfm"><span>${esc(r.teams.join(' → ') || '')}</span><span class="hl">${esc(r.season)}</span><span>${num(syn.min)} min · ${G.length} jogos</span></div>
+      <div class="pfwarn">Em ${esc(r.season)} ele jogou em competições sem Scout (o FotMob não publica as listas detalhadas: ${esc(r.tours.join(', '))}). Este resumo foi montado com a página de cada partida dele — sem percentis, porque não há a lista dos outros jogadores para comparar.</div></div></div></div>
+    <div class="card"><div class="card-h"><b>Temporada ${esc(r.season)}</b><span class="r">todas as competições · pelas partidas</span></div><div class="card-b">
+      <div class="chips pftc"><button class="chip ${!comp ? 'on' : ''}" data-psc="">Todas <span class="n">${r.games.length}</span></button>${comps.map(c => `<button class="chip ${comp === c.n ? 'on' : ''}" data-psc="${esc(c.n)}">${logo(c.id)}${esc(c.n)} <span class="n">${c.gs.length}</span></button>`).join('')}</div>
+      <div class="tsum flat pfts">${[['Jogos', T.j, `titular em ${T.tit}`], ['Minutos', num(T.min), T.j ? num(T.min / T.j, 0) + ' por jogo' : ''], ['Gols', T.g, ''], ['Assistências', T.a, ''], ['G + A por 90', T.min >= 90 ? num((T.g + T.a) / T.min * 90, 2) : '–', ''], ['Nota média', T.rt == null ? '–' : num(T.rt, 2), ''], ['Cartões', `${T.y}<small style="color:#f4c43a"> ■</small> ${T.rc}<small style="color:var(--l)"> ■</small>`, '']].map(([k, v, s]) => `<div><span>${k}</span><b>${v}</b>${s ? `<small>${s}</small>` : ''}</div>`).join('')}</div>
+      ${!comp && comps.length > 1 ? `<table class="st pftt"><thead><tr><th class="l">Competição</th><th>J</th><th>Min</th><th>G</th><th>A</th><th>Nota</th></tr></thead><tbody>${comps.map(c => { const x = tot(c.gs); return `<tr data-psc="${esc(c.n)}"><td class="tm"><div>${logo(c.id)}${esc(c.n)}</div></td><td>${x.j}</td><td>${num(x.min)}</td><td>${x.g}</td><td>${x.a}</td><td>${x.rt == null ? '–' : num(x.rt, 2)}</td></tr>`; }).join('')}</tbody></table>` : ''}
+    </div></div>
+    ${rows || rows2 ? `<div class="pfcards"><div class="card pfc" style="grid-column:1/-1"><div class="pfch"><b>Números por 90 minutos</b><small style="margin-left:auto;color:var(--mut)">${comp ? esc(comp) : 'todas as competições'} · soma das partidas</small></div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:24px">${rows}${rows2}</div></div></div>` : ''}
+    <div class="hint">Se as partidas de alguma competição não têm estatísticas no FotMob, ela entra só nos totais. <a href="#/scout/${D.code}/ranking" style="color:var(--acc)">Voltar ao ranking da ${esc(LEAGUES[D.code].name)}</a></div>`;
+}
+function bindSeasonCard(r, el, p, D) {
+  el.querySelectorAll('[data-psc]').forEach(b => b.onclick = () => { el.innerHTML = pfSeasonCard(r, el._p, el._D, b.dataset.psc); bindSeasonCard(r, el); });
+}
+const PM_SEA = {};
+// times do jogador num período, pelo histórico de carreira do FotMob (empréstimos e trocas no meio do ano)
+function careerTeams(d, from, to) {
+  const S = (((d && d.careerHistory) || {}).careerItems || {}).senior, T = (S && S.teamEntries) || [];
+  return T.map(e => ({tid: String(e.teamId), name: e.team, from: new Date(e.startDate || 0), to: e.endDate ? new Date(e.endDate) : new Date(8.64e15)})).filter(e => e.from <= to && e.to >= from);
+}
+const seasonSpan = name => { const y = parseInt(name); return /\//.test(name || '') ? [new Date(Date.UTC(y, 6, 1)), new Date(Date.UTC(y + 1, 5, 30, 23))] : [new Date(Date.UTC(y, 0, 1)), new Date(Date.UTC(y, 11, 31, 23))]; };
+// temporada passada inteira (todas as competições daquele ano), no mesmo formato de recentMatches + estatísticas da partida
+// extra = competição que precisa entrar mesmo se não estiver no histórico (a liga aberta no Scout)
+function pmSeason(p, seasonName, extra, onProg) {
+  const k = p.id + '|' + seasonName + '|' + (extra ? extra.tournamentId : '');
+  if (PM_SEA[k]) return PM_SEA[k].then(r => (onProg && onProg(r.total, r.total), r));
+  const pr = (async () => {
+    const d = await fmPlayerPage(p), yr = parseInt(seasonName), SS = (d && d.statSeasons) || [];
+    const ss = SS.find(s => s.seasonName === seasonName) || SS.find(s => parseInt(s.seasonName) === yr);
+    const tours = ss ? [...ss.tournaments] : [];
+    if (extra && !tours.some(t => String(t.tournamentId) === String(extra.tournamentId))) tours.unshift(extra);
+    const [a, b] = seasonSpan(ss ? ss.seasonName : seasonName);
+    const teams = careerTeams(d, a, b);
+    if (p.teamId && !teams.some(e => e.tid === String(p.teamId))) teams.push({tid: String(p.teamId), name: p.team, from: a, to: b});
+    const myTeam = m => { const t = new Date(m.status.utcTime); return [m.home, m.away].find(x => x && teams.some(e => e.tid === String(x.id) && t >= e.from && t <= e.to)); };
+    const list = [], miss = [];
+    await pool(tours, 3, async t => {
+      try {
+        const ms = await fmCompMatches(t.tournamentId, parseInt(ss ? ss.seasonName : seasonName));
+        const mine = ms.filter(m => m.status && m.status.finished && !m.status.cancelled && myTeam(m));
+        if (!mine.length) miss.push(t.name);
+        mine.forEach(m => list.push({m, t}));
+      } catch (e) { miss.push(t.name); }
+    });
+    const games = []; let n = 0;
+    await pool(list, 4, async ({m, t}) => {
+      try {
+        const o = await pmGet(m.id, p.id);
+        if (o && o.v.mn > 0) {
+          const mt = myTeam(m), home = mt === m.home, sc = String(m.status.scoreStr || '').split('-').map(x => parseInt(x));
+          const lc = FM_CODE[t.tournamentId];
+          games.push({m: {id: m.id, leagueId: t.tournamentId, leagueName: lc && LEAGUES[lc] ? LEAGUES[lc].name : t.name, minutesPlayed: o.v.mn, goals: o.v.goals || 0, assists: o.v.as || 0, yellowCards: o.yc, redCards: o.rc, lineupPositionId: o.st ? 1 : null, subbedIn: o.st === false, noLineup: o.st == null,
+            ratingProps: {rating: o.v.rt}, isHomeTeam: home, homeScore: sc[0], awayScore: sc[1], matchDate: {utcTime: m.status.utcTime}, opponentTeamName: home ? m.away.name : m.home.name, teamName: mt && mt.name, past: 1}, o});
+        }
+      } catch (e) {}
+      onProg && onProg(++n, list.length);
+    });
+    return {games, total: list.length, miss, teams: [...new Set(teams.map(e => e.name).filter(Boolean))], season: ss ? ss.seasonName : seasonName, tours: tours.map(t => t.name)};
+  })();
+  PM_SEA[k] = pr; pr.catch(() => delete PM_SEA[k]);
+  return pr;
+}
+const pmPast = (D, p, onProg) => pmSeason(p, D.season, {name: LEAGUES[D.code].name, tournamentId: D.fid}, onProg);
+async function scEvo(p, D) {
   let d;
   try { d = await fmPlayerPage(p); } catch (e) { const el = $('#pfEvo .card-b'); if (el) el.innerHTML = `<div class="empty">A página do jogador no FotMob não abriu (${esc(e.message)}).</div>`; return; }
   const info = $('#pfInfo');
@@ -5127,12 +5953,67 @@ async function scEvo(p) {
     if (I['Contract end'] && I['Contract end'].dateValue) bits.push(`<span>contrato até ${new Date(I['Contract end'].dateValue).toLocaleDateString('pt-BR', {month: 'short', year: 'numeric'})}</span>`);
     info.innerHTML = bits.join('');
   }
-  const ms = ((d && d.recentMatches) || []).filter(m => m.playedInMatch !== false && m.minutesPlayed > 0).map(m => {
+  const toMs = L => L.map(m => {
     const my = m.isHomeTeam ? m.homeScore : m.awayScore, op = m.isHomeTeam ? m.awayScore : m.homeScore;
     return {...m, t: new Date(m.matchDate.utcTime), r: my > op ? 'W' : my < op ? 'L' : 'D', rt: parseFloat(m.ratingProps && m.ratingProps.rating) || null, ga: (m.goals || 0) + (m.assists || 0)};
   }).sort((a, b) => a.t - b.t);
   if (route().view !== 'scout') return;
+  scSeaOpts(d, p);
+  // temporada passada: a página do jogador só tem os jogos da atual → monta com as partidas do time naquele ano
+  if (D && !D.cur) {
+    const prog = (a, b) => ['#pfTemp .card-b', '#pfEvo .card-b'].forEach(s => { const e = $(s); if (e) e.innerHTML = `<div class="scload">Juntando os jogos de ${esc(D.season)} (página de cada partida no FotMob)… <b>${a} de ${b}</b><br><small>na primeira vez demora; depois fica guardado</small></div>`; });
+    prog(0, '?');
+    let r; try { r = await pmPast(D, p, prog); } catch (e) { r = {games: []}; }
+    if (route().view !== 'scout' || +route().arg !== p.id) return;
+    const ms = toMs(r.games.map(g => g.m));
+    scTempDraw(ms, D.season, p, []);
+    scEvoDraw(ms);
+    return;
+  }
+  const ms = toMs(((d && d.recentMatches) || []).filter(m => m.playedInMatch !== false && m.minutesPlayed > 0));
+  // relacionado sem entrar (segundo o FotMob): não conta como jogo, mas aparece numa linha à parte
+  const bench = ((d && d.recentMatches) || []).filter(m => !(m.playedInMatch !== false && m.minutesPlayed > 0));
+  scTempDraw(ms, d && d.statSeasons && d.statSeasons[0] && d.statSeasons[0].seasonName, p, bench);
   scEvoDraw(ms);
+}
+// temporadas do jogador em outras ligas com Scout (da lista statSeasons da página dele no FotMob)
+function scSeaOpts(d, p) {
+  const g = $('#pfSeaX'); if (!g) return;
+  const byFid = new Map(scLeagues().map(c => [String(FOTMOB[c]), c]));
+  const seen = new Set(), opts = [];
+  ((d && d.statSeasons) || []).forEach(ss => (ss.tournaments || []).forEach(t => {
+    const code = byFid.get(String(t.tournamentId)), y = parseInt(ss.seasonName);
+    if (!code || code === p.code || isNaN(y) || seen.has(code + y)) return;
+    seen.add(code + y); opts.push(`<option value="${code}|y:${y}">${esc(LEAGUES[code].name)} ${esc(ss.seasonName)}</option>`);
+  }));
+  if (opts.length) { g.label = 'Outras ligas'; g.innerHTML = opts.join(''); } else g.remove();
+}
+// temporada inteira do jogador, somando todas as competições das partidas da página do FotMob; o filtro também vale para a evolução
+const pfTemp = {comp: ''};
+function scTempDraw(ms, season, p, bench = []) {
+  const el = $('#pfTemp .card-b'); if (!el) return;
+  if (!ms.length) { el.innerHTML = `<div class="empty">O FotMob não tem partidas dele nesta temporada.</div>`; return; }
+  const comps = [...new Map(ms.map(m => [m.leagueName, m.leagueId])).entries()].map(([n, id]) => ({n, id, ms: ms.filter(m => m.leagueName === n)})).sort((a, b) => b.ms.length - a.ms.length);
+  if (pfTemp.comp && !comps.some(c => c.n === pfTemp.comp)) pfTemp.comp = '';
+  const agg = L => {
+    const min = L.reduce((s, m) => s + (m.minutesPlayed || 0), 0), g = L.reduce((s, m) => s + (m.goals || 0), 0), a = L.reduce((s, m) => s + (m.assists || 0), 0), rts = L.map(m => m.rt).filter(x => x != null);
+    return {j: L.length, min, g, a, ga90: min >= 90 ? (g + a) / min * 90 : null, rt: rts.length ? rts.reduce((s, x) => s + x, 0) / rts.length : null, tit: L.filter(m => !m.subbedIn && !m.onBench && m.lineupPositionId != null).length,
+      y: L.reduce((s, m) => s + (m.yellowCards || 0), 0), r: L.reduce((s, m) => s + (m.redCards || 0), 0), potm: L.filter(m => m.playerOfTheMatch).length};
+  };
+  const L = pfTemp.comp ? ms.filter(m => m.leagueName === pfTemp.comp) : ms, A = agg(L);
+  const logo = id => id ? `<img src="${fmLeagueLogo(id)}" alt="" onerror="this.remove()">` : '';
+  const past = ms.length && ms[0].past; // temporada passada: montada pelas partidas
+  const tiles = [['Jogos', A.j, past && L.some(m => m.noLineup) ? '' : `titular em ${A.tit}`], ['Minutos', num(A.min), A.j ? `${num(A.min / A.j, 0)} por jogo` : ''], ['Gols', A.g, ''], ['Assistências', A.a, ''],
+    ['G + A por 90', A.ga90 == null ? '–' : num(A.ga90, 2), ''], ['Nota média', A.rt == null ? '–' : num(A.rt, 2), A.potm ? `${A.potm}× craque do jogo` : ''], ['Cartões', past && L.some(m => m.yellowCards == null) ? '–' : `${A.y}<small style="color:#f4c43a"> ■</small> ${A.r}<small style="color:var(--l)"> ■</small>`, '']];
+  let h = `<div class="chips pftc"><button class="chip ${!pfTemp.comp ? 'on' : ''}" data-ptc="">Todas <span class="n">${ms.length}</span></button>${comps.map(c => `<button class="chip ${pfTemp.comp === c.n ? 'on' : ''}" data-ptc="${esc(c.n)}">${logo(c.id)}${esc(c.n)} <span class="n">${c.ms.length}</span></button>`).join('')}</div>
+    <div class="tsum flat pfts">${tiles.map(([k, v, s]) => `<div><span>${k}</span><b>${v}</b>${s ? `<small>${s}</small>` : ''}</div>`).join('')}</div>`;
+  if (!pfTemp.comp && comps.length > 1) h += `<table class="st pftt"><thead><tr><th class="l">Competição</th><th>J</th><th>Min</th><th>G</th><th>A</th><th>G+A/90</th><th>Nota</th></tr></thead><tbody>${comps.map(c => { const x = agg(c.ms); return `<tr data-ptc="${esc(c.n)}"><td class="tm"><div>${logo(c.id)}${esc(c.n)}</div></td><td>${x.j}</td><td>${num(x.min)}</td><td>${x.g}</td><td>${x.a}</td><td>${x.ga90 == null ? '–' : num(x.ga90, 2)}</td><td>${x.rt == null ? '–' : num(x.rt, 2)}</td></tr>`; }).join('')}</tbody></table>`;
+  const bL = bench.filter(m => !pfTemp.comp || m.leagueName === pfTemp.comp);
+  if (bL.length) { const bc = {}; bL.forEach(m => { bc[m.leagueName] = (bc[m.leagueName] || 0) + 1; }); h += `<div class="hint" style="margin-top:12px">Relacionado sem entrar em campo, segundo o FotMob: ${Object.entries(bc).map(([n, k]) => `${esc(n)} ${k}`).join(' · ')}. Esses jogos não entram nas contas (outros sites às vezes registram minutos que o FotMob não tem).</div>`; }
+  if (past) h += `<div class="hint" style="margin-top:12px">Temporada passada: o FotMob só lista jogo a jogo a temporada atual, então esta foi montada com as partidas ${(() => { const ts = [...new Set(ms.map(m => m.teamName).filter(Boolean))]; return ts.length ? 'do ' + ts.map(esc).join(' e do ') : 'do time dele'; })()} em cada competição que ele disputou em ${esc(season)} (página de cada jogo; o time de cada período vem do histórico de carreira dele no FotMob).</div>`;
+  h += `<div class="hint" style="margin-top:12px">Temporada ${esc(season || 'atual')} do FotMob, somando todas as competições (amistosos incluídos). Atributos, índice e mapa de calor são só da ${esc(LEAGUES[p.code] ? LEAGUES[p.code].name : 'liga')}. Os cartões de Ataque/Criação/Defesa abaixo têm o botão "Todas as competições" (seguem a competição escolhida aqui).</div>`;
+  el.innerHTML = h;
+  el.querySelectorAll('[data-ptc]').forEach(b => b.onclick = () => { pfTemp.comp = b.dataset.ptc; evoView.comp = pfTemp.comp; scTempDraw(ms, season, p, bench); if ($('#pfEvo')) scEvoDraw(ms); if (pfCardsRedraw) pfCardsRedraw(); });
 }
 function scEvoDraw(ms) {
   const el = $('#pfEvo .card-b'); if (!el) return;
@@ -5346,20 +6227,23 @@ function tmCompare(TD, me) {
   const pc = (t, k) => { const d = TM_STATS.find(x => x[0] === k); return pctIn(TD.teams.map(x => x.m[k]).filter(v => v != null).sort((a, b) => a - b), t.m[k], d[4]); };
   const vec = t => keys.map(k => t.m[k] == null ? null : pc(t, k));
   const a = vec(me);
-  const twins = TD.teams.filter(t => t !== me).map(t => { const b = vec(t); let s = 0, c = 0; a.forEach((x, i) => { if (x != null && b[i] != null) { s += Math.abs(x - b[i]); c++; } }); return {t, sim: c ? 1 - s / c : 0}; }).sort((x, y) => y.sim - x.sim);
+  // em copas o FotMob só põe em todas as listas quem jogou bastante (eliminado na fase preliminar aparece em 2–4 listas)
+  const cover = t => keys.filter(k => t.m[k] != null).length, full = t => cover(t) >= keys.length * .6;
+  const twins = TD.teams.filter(t => t !== me && full(t)).map(t => { const b = vec(t); let s = 0, c = 0; a.forEach((x, i) => { if (x != null && b[i] != null) { s += Math.abs(x - b[i]); c++; } }); return {t, sim: c ? 1 - s / c : 0}; }).sort((x, y) => y.sim - x.sim);
   const other = TD.teams.find(t => t.id === teamView.cmp && t !== me) || (twins[0] && twins[0].t);
+  const few = TD.teams.filter(t => t !== me && !full(t)).sort((x, y) => x.name.localeCompare(y.name));
   const fm = (k, v) => v == null ? '–' : /percentage|_passpct/.test(k) ? num(v, 1) + '%' : k === 'clean_sheet_team' ? num(v) : k === 'rating_team' || k === '_conv' ? num(v, 2) : num(v, v >= 100 ? 0 : v >= 10 ? 1 : 2);
   let h = `<div class="tgrid2"><div class="card"><div class="card-h"><b>Times com estilo parecido</b><span class="r">mesma liga</span></div>${twins.slice(0, 5).map(x => `<div class="vrow" data-tmc="${x.t.id}"><img class="tl" src="${fmLogo(x.t.id)}" alt="" onerror="this.remove()" style="width:28px;height:28px;object-fit:contain"><div class="who"><b>${esc(x.t.name)}</b></div><span class="sim">${num(x.sim * 100, 1)}%</span></div>`).join('')}
       <div class="hint" style="padding:10px 16px">Semelhança entre os percentis dos dois times em ${keys.length} indicadores por jogo. Clique para comparar.</div></div>`;
   if (other) {
-    h += `<div class="card"><div class="card-h"><b>Comparar com</b><select class="rxsel" id="tmCmp" style="margin-left:10px">${TD.teams.filter(t => t !== me).sort((x, y) => x.name.localeCompare(y.name)).map(t => `<option value="${t.id}" ${t === other ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select></div>
+    h += `<div class="card"><div class="card-h"><b>Comparar com</b><select class="rxsel" id="tmCmp" style="margin-left:10px">${TD.teams.filter(t => t !== me && full(t)).sort((x, y) => x.name.localeCompare(y.name)).map(t => `<option value="${t.id}" ${t === other ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}${few.length ? `<optgroup label="Poucos dados no FotMob (jogaram pouco)">${few.map(t => `<option value="${t.id}" ${t === other ? 'selected' : ''}>${esc(t.name)} · ${cover(t)} de ${keys.length}</option>`).join('')}</optgroup>` : ''}</select></div>${other && !full(other) ? `<div class="hint" style="padding:8px 16px 0">${esc(other.name)} jogou pouco nessa competição (${other.mp ? other.mp + (other.mp === 1 ? ' jogo' : ' jogos') : 'poucos jogos'}): o FotMob só o põe em ${cover(other)} das ${keys.length} listas. "–" é falta de dado, não zero.</div>` : ''}
       <div class="duel"><div class="dr dh"><span style="color:#3ad1ff">${esc(me.name)}</span><span></span><span></span><span></span><span style="color:#2ef28a">${esc(other.name)}</span></div>${keys.map(k => { const d = TM_STATS.find(x => x[0] === k), va = me.m[k], vb = other.m[k], fa = pc(me, k), fb = pc(other, k); const better = va != null && vb != null && va !== vb ? ((d[4] ? va < vb : va > vb) ? 'a' : 'b') : ''; return `<div class="dr"><span class="va ${better === 'a' ? 'best' : ''}">${fm(k, va)}</span><div class="db l"><i style="width:${(fa || 0) * 100}%;background:#3ad1ff"></i></div><span class="dl" title="${esc(TM_HELP[k] || '')}">${esc(d[1])}</span><div class="db"><i style="width:${(fb || 0) * 100}%;background:#2ef28a"></i></div><span class="va ${better === 'b' ? 'best' : ''}">${fm(k, vb)}</span></div>`; }).join('')}</div></div>`;
   }
   return h + '</div>';
 }
 
 /* ---------- busca de jogador e de time ---------- */
-const PS = {idx: [], teams: [], loading: null, done: 0, total: 0, q: '', sel: 0};
+const PS = {idx: [], old: [], teams: [], loading: null, done: 0, total: 0, q: '', sel: 0};
 function psLoad() {
   if (PS.loading) return PS.loading;
   const codes = scLeagues(); PS.total = codes.length;
@@ -5373,6 +6257,12 @@ function psLoad() {
           if (r.TeamId && !seen.has(r.TeamId)) { seen.add(r.TeamId); PS.teams.push({tid: r.TeamId, n: r.TeamName, f: fold(r.TeamName), code}); }
         });
       }
+      // temporada anterior: acha quem ainda não jogou nesta (chegou no meio do ano, lesionado, reserva)
+      const prev = (s.seasons || [])[1];
+      if (prev) try {
+        const d = await get(fmUrl(fid, prev.sid, 'mins_played'), 6 * 3600000);
+        (((d.TopLists || [])[0] || {}).StatList || []).forEach(r => PS.old.push({id: r.ParticiantId, n: r.ParticipantName, f: fold(r.ParticipantName), team: r.TeamName, tid: r.TeamId, tf: fold(r.TeamName), code, min: r.StatValue || 0, g: scPos(r.Positions), cc: r.ParticipantCountryCode, color: r.TeamColor, sea: String(prev.sid), sn: prev.name}));
+      } catch (e) {}
     } catch (e) {}
     PS.done++; psRender();
   });
@@ -5382,8 +6272,10 @@ function psFind(q) {
   if (!toks.length) return [];
   const words = f => f.split(/[\s-]+/);
   const teams = PS.teams.filter(t => toks.every(x => t.f.includes(x))).map(t => ({t, s: (words(t.f).some(w => w.startsWith(toks[0])) ? 2 : 0) + (t.f.startsWith(toks[0]) ? 1 : 0)})).sort((a, b) => b.s - a.s).slice(0, 4).map(x => ({isTeam: 1, ...x.t}));
-  const pl = PS.idx.filter(p => toks.every(t => p.f.includes(t) || p.tf.includes(t)))
-    .map(p => ({p, s: (toks.some(t => words(p.f).includes(t)) ? 3 : 0) + (p.f.startsWith(toks[0]) || p.f.includes(' ' + toks[0]) ? 2 : 0) + (toks.every(t => p.f.includes(t)) ? 1 : 0) + Math.min(1, p.min / 3000)}))
+  const now = new Set(PS.idx.map(p => p.id)), seenOld = new Set();
+  const olds = PS.old.filter(p => !now.has(p.id) && !seenOld.has(p.id) && seenOld.add(p.id));
+  const pl = [...PS.idx, ...olds].filter(p => toks.every(t => p.f.includes(t) || p.tf.includes(t)))
+    .map(p => ({p, s: (toks.some(t => words(p.f).includes(t)) ? 3 : 0) + (p.f.startsWith(toks[0]) || p.f.includes(' ' + toks[0]) ? 2 : 0) + (toks.every(t => p.f.includes(t)) ? 1 : 0) + Math.min(1, p.min / 3000) - (p.sea ? .5 : 0)}))
     .sort((a, b) => b.s - a.s).slice(0, 12).map(x => x.p);
   return [...teams, ...pl];
 }
@@ -5395,7 +6287,7 @@ function psRender() {
   const loading = PS.done < PS.total;
   el.innerHTML = res.map((p, i) => p.isTeam
     ? `<a class="psr ${i === PS.sel ? 'on' : ''}" href="#" data-pst="${p.tid}" data-lg="${p.code}" data-nm="${esc(p.n)}"><span class="scav" style="--tc:#3a4a6a"><img src="${fmLogo(p.tid)}" alt="" style="object-fit:contain;padding:3px" onerror="this.remove()"></span><span><b>${esc(p.n)}</b><small>Time · ${esc(LEAGUES[p.code].name)}</small></span></a>`
-    : `<a class="psr ${i === PS.sel ? 'on' : ''}" href="#/scout/${p.code}/perfil/${p.id}">${scAv({id: p.id, name: p.n, color: p.color})}<span><b>${esc(p.n)}</b><small><img src="${fmLogo(p.tid)}" alt="" onerror="this.remove()">${esc(p.team || '')} · ${esc(LEAGUES[p.code].name)} · ${SC_POSN[p.g][2]}</small></span></a>`).join('')
+    : `<a class="psr ${i === PS.sel ? 'on' : ''}" href="#/scout/${p.code}/perfil/${p.id}" data-pssea="${p.sea || ''}" data-lg="${p.code}">${scAv({id: p.id, name: p.n, color: p.color})}<span><b>${esc(p.n)}</b><small><img src="${fmLogo(p.tid)}" alt="" onerror="this.remove()">${esc(p.team || '')} · ${esc(LEAGUES[p.code].name)}${p.sea ? ' ' + esc(p.sn) : ''} · ${SC_POSN[p.g][2]}</small></span></a>`).join('')
     + (loading ? `<div class="psl">procurando… ${PS.done} de ${PS.total} ligas</div>` : res.length ? '' : `<div class="psl">Nada encontrado nas ${PS.total} ligas.</div>`);
 }
 // time do FotMob → página do time (id da ESPN): mapa já conhecido ou nome mais parecido na liga
@@ -5418,6 +6310,8 @@ function psBind() {
   $('#pres').onclick = e => {
     const r = e.target.closest('.psr'); if (!r) return;
     PS.q = '';
+    // jogador: abre na temporada em que ele foi achado (atual = '', ou a anterior)
+    if (r.dataset.pssea != null && !r.dataset.pst) { scView.sea[r.dataset.lg] = r.dataset.pssea; if (location.hash === r.getAttribute('href')) go(); }
     if (r.dataset.pst) { e.preventDefault(); psOpenTeam(r.dataset.lg, r.dataset.pst, r.dataset.nm); renderSide(); }
   };
   inp.oninput = () => { PS.q = inp.value; PS.sel = 0; if (PS.q.trim().length >= 2) psLoad(); psRender(); };
@@ -5463,7 +6357,9 @@ document.addEventListener('click', e => {
   const gs = t.closest('[data-gs]'); if (gs) { gpView.stat = gs.dataset.gs; viewJogadores(renderSeq); return; }
   const gp = t.closest('[data-gp]'); if (gp) { gpView.p90 = gp.dataset.gp === '1'; viewJogadores(renderSeq); return; }
   const rx = t.closest('[data-rxs]'); if (rx && LD) { const k = rx.dataset.rxs; rxSort = {k, d: rxSort.k === k ? -rxSort.d : -1}; const sc = $('#main').scrollTop; tabRaioX(LD); $('#main').scrollTop = sc; return; }
-  const scp = t.closest('[data-scp]'); if (scp) { location.hash = '#/scout/' + (scp.dataset.lg || scView.code) + '/perfil/' + scp.dataset.scp; return; }
+  const psc = t.closest('[data-pscout]'); if (psc) { goScout(psc.dataset.pscout, psc.dataset.pst, psc.dataset.lg, psc); return; }
+  const scp = t.closest('[data-scp]'); if (scp && scp.dataset.sea != null) scView.sea[scp.dataset.lg || scView.code] = scp.dataset.sea;
+  if (scp) { location.hash = '#/scout/' + (scp.dataset.lg || scView.code) + '/perfil/' + scp.dataset.scp; return; }
   const pl = t.closest('[data-player]'); if (pl) { openPlayer(pl.dataset.player, pl.dataset.lg); return; }
   const hf = t.closest('[data-hf]'); if (hf) { hojeFilter = hf.dataset.hf; drawHoje(); return; }
   const rd = t.closest('[data-rd]'); if (rd && LD) { LD.roundIdx = Math.max(0, Math.min(LD.rounds.length - 1, LD.roundIdx + +rd.dataset.rd)); drawRound(LD); return; }
@@ -5481,7 +6377,7 @@ document.addEventListener('click', e => {
   const tpg = t.closest('[data-tpg]'); if (tpg && TP) { teamView.page += +tpg.dataset.tpg; drawTime(); return; }
   const tha = t.closest('[data-tha]'); if (tha && TP) { teamView.ha = tha.dataset.tha; drawTeamTab(); return; }
   const tbg = t.closest('[data-tbig]'); if (tbg && TP) { teamView.big = tbg.dataset.tbig === '1'; drawTeamTab(); return; }
-  const ffx = t.closest('[data-fmfx]'); if (ffx) { openFmFixture(ffx.dataset.fmfx, ffx.dataset.lid, ffx.dataset.t); return; }
+  const ffx = t.closest('[data-fmfx]'); if (ffx) { openFmFixture(ffx.dataset.fmfx, ffx.dataset.lid, ffx.dataset.t, ffx.dataset.tid); return; }
   const mt = t.closest('[data-mt]'); if (mt && MM) { MM.tab = mt.dataset.mt; document.querySelectorAll('[data-mt]').forEach(b => b.classList.toggle('on', b === mt)); drawMatchTab(); return; }
   const ev = t.closest('[data-ev]'); if (ev) { openMatch(ev.dataset.lg, ev.dataset.ev); return; }
   const tm = t.closest('[data-team]');
